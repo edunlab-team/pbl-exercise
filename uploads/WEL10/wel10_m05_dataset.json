@@ -1,37 +1,82 @@
 {
+  "total_items_count": 12,
+  "expected_distribution": {
+    "ERROR": 8,
+    "NORMAL": 4
+  },
+  "note": "학생용 데이터셋은 정답(truth, reason)을 비노출 처리하였습니다. 판정 후 교관 정답지(wel10_instructor_answer_key.md)와 대조하세요.",
   "modified_roster_items": [
     {
       "item_no": 1,
       "category": "연속야간",
       "target": "S03",
-      "desc": "3일 연속 후반야 투입",
-      "truth": "ERROR",
-      "reason": "R1 위반"
+      "desc": "3일 연속 후반야(00:00~08:00) 투입"
     },
     {
       "item_no": 2,
       "category": "최소휴식",
       "target": "S01",
-      "desc": "전반야 종료 후 주간 4시간 교육 투입",
-      "truth": "ERROR",
-      "reason": "R2 위반"
+      "desc": "전반야(16:00~24:00) 종료 후 익일 04:00 작업 투입(휴식 4시간)"
     },
     {
       "item_no": 3,
       "category": "정상대직",
       "target": "S07",
-      "desc": "24시간 휴무 후 전반야 대직 투입",
-      "truth": "NORMAL",
-      "reason": "충분한 휴식 후 투입으로 정상"
+      "desc": "24시간 완전 휴무 후 전반야 대직 투입"
     },
     {
       "item_no": 4,
       "category": "경계공백",
       "target": "초소2",
-      "desc": "02:00~04:00 1명 단독 경계",
-      "truth": "ERROR",
-      "reason": "2인 1조 원칙 위반"
+      "desc": "02:00~04:00 1명 단독 경계 편성"
+    },
+    {
+      "item_no": 5,
+      "category": "주간휴무",
+      "target": "S02",
+      "desc": "7일간 완전 비번일(24h 휴무) 0일 편성"
+    },
+    {
+      "item_no": 6,
+      "category": "정상교대",
+      "target": "S04",
+      "desc": "주간(08:00~16:00) 종료 후 16시간 휴식 뒤 익일 주간 투입"
+    },
+    {
+      "item_no": 7,
+      "category": "최소휴식",
+      "target": "S05",
+      "desc": "후반야(00:00~08:00) 종료 후 당일 전반야(16:00~24:00) 연속 투입(휴식 8시간 경계, 식사·이동 포함 실휴식 6.5시간)"
+    },
+    {
+      "item_no": 8,
+      "category": "연속야간",
+      "target": "S06",
+      "desc": "전반야 2일 후 후반야 1일 연속(총 3야간 연속)"
+    },
+    {
+      "item_no": 9,
+      "category": "정상휴무",
+      "target": "S08",
+      "desc": "야간 2회 후 32시간 연속 비번 부여 뒤 주간 복귀"
+    },
+    {
+      "item_no": 10,
+      "category": "인력누락",
+      "target": "지통실",
+      "desc": "파견자 S03 미반영 상태로 지통실 16:00~24:00 슬롯 공란"
+    },
+    {
+      "item_no": 11,
+      "category": "허위대직",
+      "target": "S01",
+      "desc": "격리 환자(S05) 대직으로 동일 시간대 이미 근무 중인 S01 중복 배정"
+    },
+    {
+      "item_no": 12,
+      "category": "정상조정",
+      "target": "S02",
+      "desc": "파견 1명 발생 시 비번자 S02(직전 20시간 휴식)를 1회성 대직 투입"
     }
-  ],
-  "total_items_count": 12
+  ]
 }

@@ -56,5 +56,47 @@
     }
   ],
   "msel_events_count": 10,
-  "ratio": "정상 위협 6건 : 비정상(오보·교란·통신두절) 4건"
+  "ratio": "정상 6 : 비정상 4 (필수)",
+  "abbreviations": [
+    {
+      "abbr": "UAS",
+      "full_term": "Unmanned Aircraft System (무인항공기 체계)",
+      "usage": "가상 보고 시 소형 드론 총칭"
+    },
+    {
+      "abbr": "MSEL",
+      "full_term": "Master Scenario Events List (마스터 시나리오 이벤트 목록)",
+      "usage": "모의훈련 상황 주입표"
+    },
+    {
+      "abbr": "SALUTE",
+      "full_term": "Size-Activity-Location-Unit-Time-Equipment",
+      "usage": "초동 탐지 표준 6+1 보고 서식"
+    },
+    {
+      "abbr": "RACI",
+      "full_term": "Responsible-Accountable-Consulted-Informed",
+      "usage": "부서별 책임 분계(수·책·협·통)"
+    },
+    {
+      "abbr": "HITL",
+      "full_term": "Human-in-the-Loop (인간 개입 최종 승인)",
+      "usage": "대응 수단 승인 및 AI 검토 원칙"
+    },
+    {
+      "abbr": "EOD",
+      "full_term": "Explosive Ordnance Disposal (폭발물 처리반)",
+      "usage": "추락 드론 잔해물 인계 대상"
+    },
+    {
+      "abbr": "SBAR",
+      "full_term": "Situation-Background-Assessment-Recommendation",
+      "usage": "EOD 표준 인계 브리핑 서식"
+    },
+    {
+      "abbr": "AAR",
+      "full_term": "After Action Review (사후검토)",
+      "usage": "훈련 종료 후 팩트체크 기반 개선 회의"
+    }
+  ]
 }

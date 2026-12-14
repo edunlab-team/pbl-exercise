@@ -1,10 +1,10 @@
 {
   "mission": "ISR03_M02",
   "spoof_thr": {
-    "clear": 8.0,
-    "night": 9.0,
-    "windy": 14.0,
-    "rain": 16.0
+    "clear": 12.0,
+    "night": 12.0,
+    "windy": 15.0,
+    "rain": 19.0
   },
   "flights": [
     {
@@ -727,5 +727,33 @@
         }
       ]
     }
+  ],
+  "code_column_mapping": {
+    "dataset_record_fields": [
+      "t",
+      "x_m",
+      "y_m",
+      "alt_m",
+      "speed_mps",
+      "heading_deg",
+      "rc_link",
+      "gps_sats",
+      "hdop"
+    ],
+    "dataframe_columns": [
+      "t",
+      "x",
+      "y",
+      "alt",
+      "speed",
+      "heading",
+      "rc"
+    ],
+    "note": "JSON 샘플은 단위 포함 표준 스키마 필드명(x_m 등)을 사용하며, 시계열 DataFrame 처리 시 축약 컬럼명(x, y, alt, speed, heading, rc)으로 매핑됩니다."
+  },
+  "compare_targets": [
+    "기상별 SPOOF_THR (clear: 12.0, night: 12.0, windy: 15.0, rain: 19.0) 일치 여부",
+    "데이터 정제 처리 속도 >= 1,000건/초 및 전처리 오류율 0%",
+    "스푸핑 보정 전후 평균 위치 오차 감소 및 단위 테스트 5/5 통과"
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "project_id": "IN10",
+  "mission_id": "IN10_M02",
+  "mission_title": "막연한 AI 조언(Baseline) 받아보고 근거 없는 일반론 한계 확인하기",
+  "description": "공고 20건과 개인 역량표 없이 단순 프롬프트(Baseline)로 AI에게 커리어 조언을 받았을 때 발생하는 4대 한계(고급 기술 남발, 빈도 근거 부재, 개인화 결여, 경험 요건 누락)를 실제 20건 공고 현실과 대조 관찰하기 위한 데이터셋",
+  "baseline_prompt": "대학교 3~4학년이 데이터 분석가로 취업하려면 어떤 기술과 경험이 가장 중요하고, 무엇부터 공부해야 하는지 보고서로 알려줘.",
+  "typical_baseline_pitfalls": [
+    {
+      "pitfall_id": "P-01",
+      "category": "고급 기술 과대 추천",
+      "baseline_claim": "딥러닝(PyTorch), 스파크(Spark), 쿠버네티스, 영문 논문 구현과 함께 빅데이터 전문성을 기르세요.",
+      "actual_20_postings_reality": "딥러닝(PyTorch) 2/20건(10%, 모두 우대), Spark 1/20건(5%), 쿠버네티스 0/20건(0%)",
+      "problem": "신입·주니어 공고 20건 현실과 동떨어진 고난도 기술을 필수처럼 추천함"
+    },
+    {
+      "pitfall_id": "P-02",
+      "category": "핵심 필수 역량 비중 축소",
+      "baseline_claim": "SQL도 알아두면 좋습니다.",
+      "actual_20_postings_reality": "SQL 17/20건(85%, 이 중 필수 15건)",
+      "problem": "가장 압도적인 필수 역량인데 정확한 출현 비율 근거 없이 가볍게 언급함"
+    },
+    {
+      "pitfall_id": "P-03",
+      "category": "개인 보유 역량 미반영",
+      "baseline_claim": "파이썬 기초부터 시작해 머신러닝 모델링을 공부하세요.",
+      "actual_20_postings_reality": "서지민은 이미 Python 1점·Excel 2점 보유, 반면 SQL은 0점",
+      "problem": "학습자의 현재 역량 수준(0~2점)을 모르므로 최시급 격차인 SQL부터 우선 추천하지 못함"
+    },
+    {
+      "pitfall_id": "P-04",
+      "category": "요구 경험 요건 누락",
+      "baseline_claim": "기술 스택 자격증과 툴 문법 위주로 준비하세요.",
+      "actual_20_postings_reality": "A/B 테스트·지표 경험 13/20건(65%), 대시보드 구축 11/20건(55%), 현업 협업 리포트 10/20건(50%)",
+      "problem": "공고에서 반복 요구하는 실무형 경험 요건을 구체적으로 짚지 못함"
+    }
+  ],
+  "actual_reference_summary": {
+    "total_postings": 20,
+    "top_skills": [
+      { "skill": "SQL", "required": 15, "preferred": 2, "total": 17, "rate_pct": 85 },
+      { "skill": "Python", "required": 13, "preferred": 3, "total": 16, "rate_pct": 80 },
+      { "skill": "BI 시각화", "required": 7, "preferred": 6, "total": 13, "rate_pct": 65 },
+      { "skill": "Excel/스프레드시트", "required": 8, "preferred": 3, "total": 11, "rate_pct": 55 },
+      { "skill": "딥러닝/빅데이터(PyTorch/Spark)", "required": 1, "preferred": 1, "total": 2, "rate_pct": 10 }
+    ],
+    "top_experiences": [
+      { "experience": "A/B 테스트·지표 경험", "required": 10, "preferred": 3, "total": 13, "rate_pct": 65 },
+      { "experience": "대시보드 구축", "required": 6, "preferred": 5, "total": 11, "rate_pct": 55 },
+      { "experience": "현업 협업 리포트", "required": 7, "preferred": 3, "total": 10, "rate_pct": 50 }
+    ]
+  }
+}

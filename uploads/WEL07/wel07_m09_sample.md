@@ -6,8 +6,10 @@
 - 가상 데이터셋(`wel07_m09_dataset.json`)을 활용하여 군진의학 MASCAL 대응 요구사항을 단계별로 검증합니다.
 - AI 코파일럿(프롬프트 질의)을 보조 도구로 활용하되, TCCC 교리 및 인간 중심 검토(HITL) 원칙에 따라 군사적·의학적 무결성을 직접 검증합니다.
 
-### 2. 가상 데이터셋 구조 안내
-- **데이터 파일:** `wel07_m09_dataset.json`
+### 2. 가상 데이터셋 및 사용 파일·위치 안내
+- **데이터 파일:** `/uploads/WEL07/wel07_m09_dataset.json`
+- **실습 노트북:** `/uploads/WEL07/wel07_m09_student.ipynb`
+- **연계 선행 산출물:** `sop/wel07_field_checklist.md` (M02 개정 체크리스트·양식), `scenarios/wel07_msel_scenario.md` (M03 MSEL), `logs/wel07_dryrun_execution_log.md` (M04 1차 기준선 로그), `reports/wel07_handover_protocol.md` (M06 개정 SBAR 템플릿), `aar/wel07_aar_session_minutes.md` (M08 AAR 개선안)
 - **주요 데이터 키 목록:** ['project', 'mission', 'title', 'baseline_vs_target', 'environmental_stresses', 'refresher_framework']
 - **데이터 활용 주의:** 본 데이터셋은 교육용 가상 시뮬레이션 표본이며, 실제 특정 인물의 군번, 성명, 부대 고유 명칭은 일체 포함되어 있지 않습니다.
 

@@ -47,6 +47,15 @@
       "status": "팽창 외형 식별 격리",
       "evidence": "격리 확인서(보고시각 미기재, 차폐백)",
       "score_hint": 0
+    },
+    {
+      "event_id": "E6 (전이평가)",
+      "category": "U-5",
+      "name": "미상 원격제어 안테나 및 수신 모듈",
+      "amount": "1점",
+      "status": "비접촉 격리 표지 후 보안 전문기관 인계 대기(인계 확인서 접수 서명 미확보)",
+      "evidence": "임시 영수증(단일 서명) + 사진 기록 카드(시각·위치 기재)",
+      "score_hint": "학습자 직접 산출(미공개 변형 사례)"
     }
   ],
   "attribution_scoring_rubric": [

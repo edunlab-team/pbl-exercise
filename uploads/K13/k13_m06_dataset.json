@@ -2,7 +2,7 @@
   "project": "K13",
   "mission": "K13_M06",
   "title": "하이브리드 추천 만들기",
-  "summary": "다중 추천 점수 Min-Max 정규화 및 탐색/검증 분할 하이브리드 가중치 최적화 데이터",
+  "summary": "다중 추천 점수 Min-Max 정규화 및 탐색/검증 분할(30명/30명) 하이브리드 가중치 최적화 데이터",
   "dataset": {
     "dev_soldiers_count": 30,
     "test_soldiers_count": 30,
@@ -18,31 +18,46 @@
           "CBF",
           "User-CF"
         ],
-        "dev_precision_at_5": 0.233,
+        "dev_precision_at_5": 0.213,
+        "coverage_pct": 95.0,
         "status": "SELECTED"
       },
       {
         "weights": [
-          0.1,
-          0.6,
+          0.2,
+          0.5,
           0.3
         ],
-        "dev_precision_at_5": 0.225
+        "labels": [
+          "인기도",
+          "CBF",
+          "User-CF"
+        ],
+        "dev_precision_at_5": 0.213,
+        "coverage_pct": 98.0
       },
       {
         "weights": [
-          0.0,
-          0.8,
-          0.2
+          0.1,
+          0.5,
+          0.4
         ],
-        "dev_precision_at_5": 0.217
+        "labels": [
+          "인기도",
+          "CBF",
+          "User-CF"
+        ],
+        "dev_precision_at_5": 0.213,
+        "coverage_pct": 98.0
       }
     ],
     "test_set_generalization_results": {
+      "evaluation_group": "검증용 장병 30명 (동일 평가 집단)",
       "single_best_cbf": 0.213,
       "hybrid_ensemble": 0.227,
       "performance_lift_pct": "+6.57%",
       "status": "PASS"
-    }
+    },
+    "sample_size_limitation_note": "표본이 30명이라 작은 차이는 우연일 수 있으며, 가중치(0, 0.7, 0.3)는 절대 정답이 아니라 데이터에 맞춰 탐색한 값입니다. 성능 비교는 반드시 동일 평가 집단(검증용 30명) 안에서 해석해야 합니다."
   }
 }

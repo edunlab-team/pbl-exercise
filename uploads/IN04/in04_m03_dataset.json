@@ -1,0 +1,44 @@
+{
+  "projectId": "IN04",
+  "missionId": "IN04_M03",
+  "title": "목표 독자·브랜드 용어집 반영 현지화 프롬프트 고도화하기",
+  "promptBlueprint": {
+    "role": "글로벌 SaaS 브랜드의 영문 로컬라이제이션 카피라이터",
+    "audienceAndTone": "미국·유럽 글로벌 스타트업 팀 리더 | 명확(Clear)·실용적(Actionable)·능동태(Active Voice)",
+    "fewShotExamples": [
+      {
+        "korean": "AI 비서가 반복 업무 시간을 아껴주는 데 도움을 줄 수 있습니다.",
+        "badLiteral": "An AI Helper can help you to save your repetitive work time.",
+        "goodLocalized": "Cut repetitive work in half with your AI Assistant."
+      },
+      {
+        "korean": "체험 종료 전 해지하지 않으면 자동 결제됩니다.",
+        "badLiteral": "Enjoy your free trial seamlessly.",
+        "goodLocalized": "Automatically billed after your 14-day free trial unless canceled beforehand."
+      }
+    ]
+  },
+  "baselineMetrics": {
+    "glossaryCompliance": "9 / 20 (45%)",
+    "omittedConstraints": 4,
+    "brokenTagsOrVars": 5,
+    "translationeseCount": 5,
+    "ctaOverLimit": 2
+  },
+  "enterpriseToneTestSections": [
+    {
+      "sectionId": "SEC-01",
+      "sectionName": "히어로 배너 (Hero)",
+      "koreanText": "일 잘하는 팀의 비밀, <strong>FlowSync AI 워크스페이스</strong>. AI 비서가 반복 업무 시간을 아껴주는 데 도움을 줄 수 있습니다. 지금 무료로 시작해보기"
+    },
+    {
+      "sectionId": "SEC-04",
+      "sectionName": "핵심 기능 3 (보안 및 권한)",
+      "koreanText": "{user_name}님, 역할 기반 접근 제어와 감사 로그로 팀 데이터를 안전하게 보호합니다. <a href=\"/security\">보안 아키텍처 보기</a>"
+    }
+  ],
+  "enterpriseAudienceProfile": {
+    "audience": "대기업(Enterprise) 정보보안·컴플라이언스 담당자 및 IT 거버넌스 총괄",
+    "tone": "검증 가능성(Verifiable), 통제력(Control), 감사 추적성(Auditability), 격식 있고 신뢰감 있는 B2B 톤"
+  }
+}

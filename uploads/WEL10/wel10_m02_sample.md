@@ -8,8 +8,8 @@
 
 ### 2. 가상 데이터셋 안내
 - 파일명: `wel10_m02_dataset.json`
-- `check_criteria`: 4대 점검 기준 및 수학적 판정 수식 정의
-- `pocket_guide_spec`: 휴대 요약 카드 규격 및 설계 제약조건
+- `inspection_criteria_4rules`: 4대 점검 기준 및 수학적 판정 수식 정의
+- `pocket_card_template`: 휴대 요약 카드 규격 및 설계 제약조건
 
 ### 3. 세부 단계별 수행 가이드
 1. **점검 기준 수식화**: 연속 야간 2회 이하, 근무 간 휴식 8시간 이상 계산 공식을 정립합니다.

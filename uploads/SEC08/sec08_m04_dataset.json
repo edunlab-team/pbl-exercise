@@ -28,5 +28,128 @@
     "sop_adherence_rate": "80% 이상",
     "report_lead_time": "3분(180초) 이내",
     "bottleneck_identifications": "2건 이상"
-  }
+  },
+  "inject_cards": [
+    {
+      "id": "MSEL-01",
+      "type": "정상",
+      "time": "T+01",
+      "desc": "정찰 드론 기지 동문 접근",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-02",
+      "type": "정상",
+      "time": "T+03",
+      "desc": "유류저장소 자폭 의심 드론 급강하",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-03",
+      "type": "비정상",
+      "time": "T+05",
+      "desc": "철새 무리 레이더 오인 식별",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-04",
+      "type": "정상",
+      "time": "T+08",
+      "desc": "탄약창 물체 투하 시도 관측",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-05",
+      "type": "비정상",
+      "time": "T+11",
+      "desc": "인근 농가 비인가 방제용 드론 출현",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-06",
+      "type": "정상",
+      "time": "T+14",
+      "desc": "지휘소 옥상 드론 선회 정찰",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-07",
+      "type": "비정상",
+      "time": "T+17",
+      "desc": "통제실 주 무전망 일시적 잡음 통신 두절",
+      "is_unexpected": true
+    },
+    {
+      "id": "MSEL-08",
+      "type": "정상",
+      "time": "T+20",
+      "desc": "서문 초소 수류탄 모의 모형 투하",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-09",
+      "type": "비정상",
+      "time": "T+23",
+      "desc": "아군 공병 수색 드론 사전 통보 누락기",
+      "is_unexpected": false
+    },
+    {
+      "id": "MSEL-10",
+      "type": "정상",
+      "time": "T+26",
+      "desc": "복합 자폭 드론 동·남 동시 침투",
+      "is_unexpected": false
+    }
+  ],
+  "timestamp_log_template": {
+    "fields": [
+      "event_id",
+      "detect_sec",
+      "report_sec",
+      "relay_sec",
+      "action_sec",
+      "lead_time_sec",
+      "sop_pass",
+      "note"
+    ],
+    "milestones": [
+      "최초 탐지",
+      "통제실 접수",
+      "경보 발령",
+      "전파 완료",
+      "방호·출동 완료"
+    ]
+  },
+  "sop_checklist_template": [
+    {
+      "check_item": "SALUTE 필수 보고 항목 누락 없음",
+      "target_role": "경계조",
+      "pass_fail": "",
+      "note": ""
+    },
+    {
+      "check_item": "통제실 수신 복창 및 방호 등급 정확 발령",
+      "target_role": "방호통제실",
+      "pass_fail": "",
+      "note": ""
+    },
+    {
+      "check_item": "3자 동시 전파 및 예비망 전환 절차 준수",
+      "target_role": "방호통제실",
+      "pass_fail": "",
+      "note": ""
+    },
+    {
+      "check_item": "지휘관 승인 후 대응 수단 모의 선언 준수",
+      "target_role": "대응조",
+      "pass_fail": "",
+      "note": ""
+    },
+    {
+      "check_item": "야외 인원 대피 유도 및 출입 통제 완료",
+      "target_role": "시설관리반",
+      "pass_fail": "",
+      "note": ""
+    }
+  ]
 }

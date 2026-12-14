@@ -1,0 +1,46 @@
+{
+  "projectId": "IN05",
+  "missionId": "IN05_M02",
+  "title": "데이터 없이 쓴 AI 초안(Baseline)의 수치·해석 오류 찾기",
+  "baselineInputRule": "M01에서 작성한 질문 3가지 중 계산 결과 수치(예: +63.3%, 13.0%, 30.0%→39.2%, +4.3%p, 0.2% 등)가 포함된 경우 반드시 수치를 모두 제거한 순수 질문 문장만 Baseline 프롬프트에 입력할 것",
+  "baselinePromptTemplate": "최근 5년간(2022~2026) 국내 산업 온라인 유통과 고용 트렌드를 주제로 아래 3가지 질문에 답하는 블로그 글을 작성해줘.\n1) 전체 산업 매출 대비 모바일 채널만 급성장한 이유는?\n2) 온라인 거래 비중 증가와 실제 고용 인원 증가는 같이 움직였는가?\n3) 최근 변화는 일시적 효과인가, 구조적 변화인가?",
+  "groundTruthSummary": {
+    "2022_totalSales_billionKRW": 11000,
+    "2024_totalSales_billionKRW": 12400,
+    "2025_totalSales_billionKRW": 13100,
+    "2026_totalSales_billionKRW": 13650,
+    "totalSales_2022_to_2026_cagrPct": 5.5,
+    "mobileSales_2022_to_2026_growthPct": 63.3,
+    "mobileSales_2022_to_2026_cagrPct": 13.0,
+    "onlineShare_2022_pct": 30.0,
+    "onlineShare_2024_pct": 34.2,
+    "onlineShare_2025_pct": 38.5,
+    "onlineShare_2025_diff_pctp": 4.3,
+    "onlineShare_2026_pct": 39.2,
+    "offlineSales_2025_yoyPct": -1.3,
+    "employment_2025_yoyPct": 0.2,
+    "employment_2026_yoyPct": 0.2
+  },
+  "errorTaxonomy4": [
+    {
+      "code": "E01",
+      "type": "없는 수치 환각",
+      "description": "원천 데이터에 없는 통계 수치나 비율을 AI가 그럴듯하게 지어낸 경우 (예: 온라인 비중 50% 돌파, 매년 15% 급감)"
+    },
+    {
+      "code": "E02",
+      "type": "단위/시점 오류",
+      "description": "%와 %p 혼동, 백만원과 억원 단위 오류, 기준연도/잠정치 여부 불명확"
+    },
+    {
+      "code": "E03",
+      "type": "상관관계의 인과 비약",
+      "description": "두 지표가 같은 시기에 움직였다는 이유만으로 '~때문에 급감', '확실히 입증'처럼 원인을 단정한 경우"
+    },
+    {
+      "code": "E04",
+      "type": "출처 부재",
+      "description": "인용 수치나 주장의 근거 기관·통계표명·기준시점([출처 N])이 전혀 명시되지 않은 경우"
+    }
+  ]
+}

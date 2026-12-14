@@ -1,0 +1,250 @@
+{
+  "projectId": "IN04",
+  "missionId": "IN04_M01",
+  "title": "목표 독자·브랜드 톤 설정 및 브랜드 용어집 만들기",
+  "persona": {
+    "name": "최유진",
+    "role": "전역 예정 병장 (글로벌 SaaS 마케팅·콘텐츠 직무 취업 준비생)",
+    "product": "FlowSync AI (글로벌 스타트업·중소팀용 AI 업무 자동화 SaaS)"
+  },
+  "targetAudienceProfile": {
+    "primary": "미국·유럽 글로벌 스타트업 프로덕트 매니저(PM) 및 5~50명 규모 팀 리더",
+    "brandToneKeywords": [
+      "Clear (명확한)",
+      "Actionable (실용적인)",
+      "Confident (신뢰감 있는)"
+    ],
+    "styleRules": [
+      "수동태 지양 및 능동태 우선 (Active Voice)",
+      "한국어 우회 서술('~에 도움을 줄 수 있습니다')은 직접적 행동·효익으로 의역",
+      "CTA 버튼은 동사 원형으로 시작하며 영문 공백·문장부호 포함 25자 이내로 제한"
+    ]
+  },
+  "sourceSections": [
+    {
+      "sectionId": "SEC-01",
+      "sectionName": "히어로 배너 (Hero)",
+      "koreanText": "일 잘하는 팀의 비밀, <strong>FlowSync AI 워크스페이스</strong>. AI 비서가 반복 업무 시간을 아껴주는 데 도움을 줄 수 있습니다. 지금 무료로 시작해보기",
+      "protectedElements": [
+        "<strong>FlowSync AI 워크스페이스</strong>"
+      ],
+      "ctaText": "지금 무료로 시작해보기",
+      "notes": "우회 서술('도움을 줄 수 있습니다') 직역 주의, CTA 영문 공백·문장부호 포함 25자 이내 동사 원형 시작"
+    },
+    {
+      "sectionId": "SEC-02",
+      "sectionName": "핵심 기능 1 (AI 비서)",
+      "koreanText": "<strong>AI 비서</strong>가 회의록과 업무 요청을 자동 정리해 실수할 걱정을 덜어줍니다. 완성된 문서는 원클릭 내보내기로 팀 채널에 바로 공유하세요.",
+      "protectedElements": [
+        "<strong>AI 비서</strong>"
+      ],
+      "notes": "'실수할 걱정을 덜어줍니다'를 간결한 SaaS 카피로 의역 필요"
+    },
+    {
+      "sectionId": "SEC-03",
+      "sectionName": "핵심 기능 2 (협업 워크스페이스)",
+      "koreanText": "하나의 <strong>워크스페이스</strong>에서 실시간 공동 편집과 대시보드 공유가 가능합니다. 클릭 한 번으로 보고서 완성을 경험해 보세요.",
+      "protectedElements": [
+        "<strong>워크스페이스</strong>"
+      ],
+      "notes": "'워크스페이스' 용어 일관성 유지(Workroom/Space 금지)"
+    },
+    {
+      "sectionId": "SEC-04",
+      "sectionName": "핵심 기능 3 (보안 및 권한)",
+      "koreanText": "{user_name}님, 역할 기반 접근 제어와 감사 로그로 팀 데이터를 안전하게 보호합니다. <a href=\"/security\">보안 아키텍처 보기</a>",
+      "protectedElements": [
+        "{user_name}",
+        "<a href=\"/security\">...</a>"
+      ],
+      "notes": "동적 변수 {user_name} 및 링크 href 속성 훼손 금지"
+    },
+    {
+      "sectionId": "SEC-05",
+      "sectionName": "요금제 표 (Pricing)",
+      "koreanText": "스타터 플랜: 무료(최대 5명) | 팀 요금제({plan}): 월 29,000원 ({{price}}/월), <strong>14일 무료 체험</strong> 제공 | 엔터프라이즈: 맞춤 견적(전담 매니저 지원)",
+      "protectedElements": [
+        "{plan}",
+        "{{price}}",
+        "<strong>14일 무료 체험</strong>",
+        "5명",
+        "29,000원",
+        "14일"
+      ],
+      "notes": "변수와 수치(5명, 29,000원, 14일) 정확성 최우선"
+    },
+    {
+      "sectionId": "SEC-06",
+      "sectionName": "주의사항 및 결제 조건 (Notice)",
+      "koreanText": "안내: 모든 유료 플랜은 <strong>14일 무료 체험</strong> 종료 전 해지하지 않으면 자동 결제됩니다. 최초 결제 후 환불 기한 7일 이내 전액 환불 가능하며, 연간 결제 시 최대 30% 할인이 적용됩니다(단, 프로모션 중복 불가).",
+      "protectedElements": [
+        "<strong>14일 무료 체험</strong>",
+        "14일",
+        "7일",
+        "30%"
+      ],
+      "notes": "'해지하지 않으면 자동 결제', '단, 프로모션 중복 불가' 등 제약 단서 누락 금지"
+    },
+    {
+      "sectionId": "SEC-07",
+      "sectionName": "하단 CTA 배너 (CTA)",
+      "koreanText": "팀의 생산성을 한 단계 높일 준비가 되셨나요? 지금 무료로 시작해보기 | 영업팀에 문의하기 | <a href=\"/pricing\">요금제 자세히 보기</a>",
+      "protectedElements": [
+        "<a href=\"/pricing\">...</a>"
+      ],
+      "ctaText": "지금 무료로 시작해보기 / 영업팀에 문의하기",
+      "notes": "두 개의 CTA 모두 영문 공백·문장부호 포함 25자 이내 동사 원형 시작 권장"
+    },
+    {
+      "sectionId": "SEC-08",
+      "sectionName": "자주 묻는 질문 (FAQ)",
+      "koreanText": "Q1. 무료 체험이 끝나면 바로 요금이 청구되나요? A1. 체험 종료 3일 전 알림 메일을 보내드리며, 종료 전 해지하지 않으면 등록된 카드로 자동 결제됩니다. Q2. 팀 요금제에서 중간에 인원을 추가할 수 있나요? A2. 네, 워크스페이스 설정에서 언제든 좌석을 추가할 수 있으며 일할 계산됩니다.",
+      "protectedElements": [
+        "3일"
+      ],
+      "notes": "일할 계산(prorated), 자동 결제, 워크스페이스 용어 정확히 반영"
+    }
+  ],
+  "glossaryCandidates20": [
+    {
+      "id": "G01",
+      "ko": "워크스페이스",
+      "doUse": "Workspace",
+      "dontUse": "Workroom, Space, Desk",
+      "note": "고유 기능명, 첫 글자 대문자"
+    },
+    {
+      "id": "G02",
+      "ko": "AI 비서",
+      "doUse": "AI Assistant",
+      "dontUse": "AI Secretary, AI Helper",
+      "note": "제품 핵심 AI 모듈명"
+    },
+    {
+      "id": "G03",
+      "ko": "원클릭 내보내기",
+      "doUse": "One-Click Export",
+      "dontUse": "Single-click output, 1-click download",
+      "note": "기능 버튼 및 본문 공통"
+    },
+    {
+      "id": "G04",
+      "ko": "스타터 플랜",
+      "doUse": "Starter Plan",
+      "dontUse": "Beginner Plan, Basic Tier",
+      "note": "요금제 고유명"
+    },
+    {
+      "id": "G05",
+      "ko": "팀 요금제",
+      "doUse": "Team Plan",
+      "dontUse": "Group Tier, Team Version",
+      "note": "요금제 표·FAQ 일관 적용"
+    },
+    {
+      "id": "G06",
+      "ko": "엔터프라이즈",
+      "doUse": "Enterprise",
+      "dontUse": "Corporate Plan, Big Company Tier",
+      "note": "대기업용 요금제"
+    },
+    {
+      "id": "G07",
+      "ko": "14일 무료 체험",
+      "doUse": "14-day free trial",
+      "dontUse": "two-week free experience",
+      "note": "수치 14 유지, 자동 결제 단서 병기"
+    },
+    {
+      "id": "G08",
+      "ko": "자동 결제",
+      "doUse": "auto-billed / automatic billing",
+      "dontUse": "auto-paid, self-checkout",
+      "note": "결제 약관 필수 용어"
+    },
+    {
+      "id": "G09",
+      "ko": "지금 무료로 시작해보기",
+      "doUse": "Start Free Trial",
+      "dontUse": "Let's start for free right now",
+      "note": "CTA 25자 이내 동사 시작"
+    },
+    {
+      "id": "G10",
+      "ko": "영업팀에 문의하기",
+      "doUse": "Contact Sales",
+      "dontUse": "Ask our business team",
+      "note": "CTA 25자 이내 동사 시작"
+    },
+    {
+      "id": "G11",
+      "ko": "실시간 공동 편집",
+      "doUse": "Real-time collaboration",
+      "dontUse": "Live together editing",
+      "note": "기능2 핵심 키워드"
+    },
+    {
+      "id": "G12",
+      "ko": "대시보드",
+      "doUse": "Dashboard",
+      "dontUse": "Control board, Status screen",
+      "note": "UI 화면 명칭"
+    },
+    {
+      "id": "G13",
+      "ko": "역할 기반 접근 제어",
+      "doUse": "Role-Based Access Control (RBAC)",
+      "dontUse": "Position access block",
+      "note": "보안 표준 약어 병기"
+    },
+    {
+      "id": "G14",
+      "ko": "감사 로그",
+      "doUse": "Audit Logs",
+      "dontUse": "Check history, Inspection log",
+      "note": "엔터프라이즈 보안 기능명"
+    },
+    {
+      "id": "G15",
+      "ko": "전담 매니저",
+      "doUse": "Dedicated Account Manager",
+      "dontUse": "Exclusive manager, Private staff",
+      "note": "엔터프라이즈 지원 항목"
+    },
+    {
+      "id": "G16",
+      "ko": "맞춤 견적",
+      "doUse": "Custom Pricing",
+      "dontUse": "Tailored estimate, Made-to-order price",
+      "note": "요금제 표 표기"
+    },
+    {
+      "id": "G17",
+      "ko": "일할 계산",
+      "doUse": "Prorated billing",
+      "dontUse": "Daily divided calculation",
+      "note": "FAQ 과금 안내 용어"
+    },
+    {
+      "id": "G18",
+      "ko": "좌석",
+      "doUse": "Seat",
+      "dontUse": "Chair, Spot, Person slot",
+      "note": "SaaS 라이선스 단위"
+    },
+    {
+      "id": "G19",
+      "ko": "환불 기한 7일",
+      "doUse": "7-day refund window",
+      "dontUse": "1-week money-back limit",
+      "note": "약관 수치 7 유지"
+    },
+    {
+      "id": "G20",
+      "ko": "연간 결제",
+      "doUse": "Annual billing",
+      "dontUse": "Yearly pay, Once-a-year payment",
+      "note": "할인 조건 필수 용어"
+    }
+  ]
+}

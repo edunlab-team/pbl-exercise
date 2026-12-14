@@ -5,29 +5,45 @@
   "metrics_comparison": {
     "indicators": [
       {
-        "name": "면담 후 지휘 보고 지연 시간",
-        "run1": "185초",
-        "run2": "95초",
-        "improvement": "48.6% 단축 (목표 30% 초과 달성)"
+        "name": "면담 후 지휘 보고 지연 시간(면담 종료→보고 개시)",
+        "source_baseline": "M04 Dry-run",
+        "run1_value": 185,
+        "unit": "초",
+        "target": "30% 이상 단축(≤129초)",
+        "run2_value": null,
+        "improvement_pct": null
       },
       {
         "name": "당직 교대 인계 소요 시간",
-        "run1": "18분",
-        "run2": "10분",
-        "improvement": "44.4% 단축"
+        "source_baseline": "M06 인계 실습",
+        "run1_value": 18,
+        "unit": "분",
+        "target": "30% 이상 단축(≤12.6분)",
+        "run2_value": null,
+        "improvement_pct": null
       },
       {
         "name": "기록지 내 단정/진단 표현 사용 건수",
-        "run1": "5건",
-        "run2": "0건",
-        "improvement": "100% 제거 (목표 50% 초과 달성)"
+        "source_baseline": "M04 Dry-run",
+        "run1_value": 5,
+        "unit": "건",
+        "target": "50% 이상 감소(≤2건, 권장 0건)",
+        "run2_value": null,
+        "improvement_pct": null
       },
       {
         "name": "필수 확인 항목 누락 건수",
-        "run1": "3건",
-        "run2": "0건",
-        "improvement": "100% 제거"
+        "source_baseline": "M04 Dry-run",
+        "run1_value": 3,
+        "unit": "건",
+        "target": "누락 0건 달성",
+        "run2_value": null,
+        "improvement_pct": null
       }
     ]
+  },
+  "formula_guide": {
+    "improvement_pct": "((run1 - run2) / run1) * 100",
+    "zero_baseline_rule": "run1 == 0인 경우 run2 == 0이면 '무결함 유지(PASS)', run2 > 0이면 '악화(FAIL)'로 판정(0 나눗셈 방지)"
   }
 }

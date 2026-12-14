@@ -1,9 +1,11 @@
 {
   "mission": "ISR03_M05",
   "thresholds": {
-    "p_high": 0.7,
-    "entropy_max": 0.65,
-    "quality_min": 0.6
+    "p_high": 0.6,
+    "h_max": 0.8,
+    "p_med": 0.25,
+    "quality_spoof_pts_max": 10,
+    "quality_missing_max": 15
   },
   "cases": [
     {
@@ -36,5 +38,10 @@
       "log_quality": 0.4,
       "true_actor": "hostile"
     }
+  ],
+  "compare_targets": [
+    "등급 임계값(P_HIGH=0.60, H_MAX=0.80, P_MED=0.25) 및 품질 기준(spoof_pts<10, missing<15) 일치 여부",
+    "단정형 규칙 대비 신뢰도 엔진 High 등급 오경보율 40% 이상 감축 여부",
+    "±2% 입력 잡음 20회 반복 시 등급 산출 일관성 >= 90% 및 단정 문구 배제 여부"
   ]
 }

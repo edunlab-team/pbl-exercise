@@ -35,5 +35,153 @@
     }
   ],
   "error_cards_count": 12,
-  "target_success_rate": "85% 이상"
+  "target_success_rate": "85% 이상",
+  "error_cards": [
+    {
+      "id": "E01",
+      "channel": "동문 초소",
+      "report": "고도 120m 4로터 드론, 탄약고 상공 3분 선회 및 하부 광학렌즈 육안 확인"
+    },
+    {
+      "id": "E02",
+      "channel": "북측 감시탑",
+      "report": "고도 80m 다수 소형 물체 불규칙 편대 비행, 모터 소음 없음, 날갯짓 관측"
+    },
+    {
+      "id": "E03",
+      "channel": "서문 초소",
+      "report": "저고도 35m 고속 직진 비행체, 유류저장소 방향 급강하 궤적 포착"
+    },
+    {
+      "id": "E04",
+      "channel": "남측 외곽",
+      "report": "기지 경계선 외측 400m 농경지 상공 저속 직선 왕복, 백색 분무 확인"
+    },
+    {
+      "id": "E05",
+      "channel": "지휘소 옥상",
+      "report": "야간 소등 비행체, 하부 원통형 탑재체 매달린 상태로 지휘소 접근"
+    },
+    {
+      "id": "E06",
+      "channel": "비행장 통제",
+      "report": "사전 승인 비행계획서에 등록된 호출부호 및 식별등 점멸 비행체 통과"
+    },
+    {
+      "id": "E07",
+      "channel": "동남 모서리",
+      "report": "2기 동시 침입, 1기 고고도 정찰 및 1기 초소 상공 투하 자세 전환"
+    },
+    {
+      "id": "E08",
+      "channel": "센서 경보",
+      "report": "강우 중 단일 레이더 반사파 2초 점멸 후 소멸, 인접 초소 육안·음향 무관측"
+    },
+    {
+      "id": "E09",
+      "channel": "탄약창 초소",
+      "report": "강한 고주파 모터음과 함께 철책 월담 비행, 육안·열상 동시 포착"
+    },
+    {
+      "id": "E10",
+      "channel": "연병장 초소",
+      "report": "통신두절 직전 급강하 드론 식별, 2개 초소 교차 방위 일치"
+    },
+    {
+      "id": "E11",
+      "channel": "예비 무전망",
+      "report": "미식별 채널에서 '전 구역 해제' 단발 음성 수신, 통제실 공식 발령 기록 없음"
+    },
+    {
+      "id": "E12",
+      "channel": "유류고 초소",
+      "report": "FPV형 고속 드론 방호벽 외곽 선회 후 저장탱크 방향 재진입"
+    }
+  ],
+  "judgment_matrix_template": [
+    {
+      "card_id": "E01",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E02",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E03",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E04",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E05",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E06",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E07",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E08",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E09",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E10",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E11",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    },
+    {
+      "card_id": "E12",
+      "applied_rules": "",
+      "cross_check_result": "",
+      "team_judgment": "",
+      "escalation_action": ""
+    }
+  ]
 }

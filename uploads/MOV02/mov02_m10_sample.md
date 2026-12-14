@@ -12,7 +12,7 @@
 - `daily_requests_14`: 하루 동안 순차 접수되는 14건 시차 수송 요청(시각, 목적지, 화물량, 기한)
 - `kpi_benchmark_table`: 기존 단순 트럭 기준선(Baseline) 대비 통합 시스템 성과 비교표
 - `operations_manual_toc`: 9장 표준 운영 매뉴얼(`docs/mov02_final_manual.md`) 목차 구조
-- `briefing_summary_spec`: 군 지휘관 보고용 1페이지 브리핑 요약 명세
+- (워크북 코드 내 생성) 군 지휘관 보고용 1페이지 브리핑 요약 및 자체 점검 결과
 
 ### 3. 검증 지표
 - 사전 환경 점검 전 항목 PASS(100%) 및 통합 파이프라인 무오류 완주

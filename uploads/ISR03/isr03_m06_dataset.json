@@ -2,19 +2,19 @@
   "mission": "ISR03_M06",
   "refresh_sec": 1,
   "window_sec": 10,
-  "dwell_radius_m": 200,
+  "dwell_radius_m": 300,
   "zones": [
     {
-      "name": "Zone-A(비인가)",
-      "x": 500,
-      "y": 500,
-      "radius_m": 200
+      "name": "NFZ(가상 비인가 구역)",
+      "x": 2500.0,
+      "y": 2500.0,
+      "r": 700.0
     },
     {
-      "name": "Zone-B(관심)",
-      "x": -300,
-      "y": 250,
-      "radius_m": 180
+      "name": "WATCH(가상 관심 구역)",
+      "x": -2000.0,
+      "y": 1500.0,
+      "r": 600.0
     }
   ],
   "tracks": [
@@ -388,5 +388,16 @@
         }
       ]
     }
+  ],
+  "dwell_span_sec": 60,
+  "highlight_thresholds": {
+    "low_alt_m": 60,
+    "weak_rc": 25,
+    "high_speed_mps": 20
+  },
+  "compare_targets": [
+    "비인가 구역(NFZ: 2500, 2500, r=700), 관심 구역(WATCH: -2000, 1500, r=600), 체류 기준(radius=300, span=60) 일치 여부",
+    "1초 주기 스트림 갱신 평균·최대 처리시간(100ms 이내) 및 렌더링 1초 이내 달성 여부",
+    "강조 기준(저고도<60m, 조종신호<25, 고속>20m/s) 및 4종 시각화 구성 확인"
   ]
 }

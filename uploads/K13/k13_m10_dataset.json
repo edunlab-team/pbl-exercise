@@ -2,10 +2,10 @@
   "project": "K13",
   "mission": "K13_M10",
   "title": "추천 도우미 완성하기",
-  "summary": "엔드투엔드 추천 도우미(Assistant) 통합 파이프라인 구성 및 5대 자체점검 체크리스트 데이터",
+  "summary": "엔드투엔드 추천 도우미(Assistant) 통합 파이프라인 구성 및 9개 자체점검 체크리스트 데이터",
   "dataset": {
     "pipeline_stages": [
-      "1. Data Integrity Check (check_ratings)",
+      "1. Data Integrity Check (validate)",
       "2. User Profiling & Cold-Start Routing",
       "3. Multi-Model Scoring (Popularity, CBF, User-CF)",
       "4. Min-Max Normalization & Hybrid Ensemble",
@@ -15,33 +15,57 @@
     ],
     "self_check_results": [
       {
-        "item": "오류 데이터(비정상 ID/범위 초과) 차단율",
-        "target": "100%",
+        "item": "잘못된 수강 기록 3건 차단",
+        "target": "오류 3건 차단 / 정상 1건 통과",
+        "achieved": "PASS",
+        "status": "PASS"
+      },
+      {
+        "item": "이미 수강한 콘텐츠를 추천하지 않음",
+        "target": "기수강 제외 100%",
         "achieved": "100%",
         "status": "PASS"
       },
       {
-        "item": "기수강 과정 추천 제외율",
-        "target": "100%",
-        "achieved": "100%",
+        "item": "장병 60명 모두 5개 추천",
+        "target": "60명 전원 5건",
+        "achieved": "60/60명 5건",
         "status": "PASS"
       },
       {
-        "item": "추천 사유(XAI) 누락률",
-        "target": "0%",
-        "achieved": "0%",
+        "item": "모든 추천에 이유 제시",
+        "target": "사유 누락 0건",
+        "achieved": "0건",
         "status": "PASS"
       },
       {
-        "item": "장병 1인당 추천 처리 응답 속도",
-        "target": "< 1.0초",
-        "achieved": "0.082초",
+        "item": "추천마다 서로 다른 주제 3개 이상",
+        "target": "주제 수 >= 3",
+        "achieved": ">= 3",
         "status": "PASS"
       },
       {
-        "item": "목표 정밀도(Precision@5) 유지",
-        "target": ">= 0.200",
-        "achieved": "0.203",
+        "item": "신규 전입 장병도 5개 추천",
+        "target": "5건 및 사유 제시",
+        "achieved": "5건",
+        "status": "PASS"
+      },
+      {
+        "item": "Precision@5가 인기도의 2배 이상",
+        "target": ">= 2 * 0.057",
+        "achieved": "0.217",
+        "status": "PASS"
+      },
+      {
+        "item": "전체 처리 5초 이내 (60명 일괄 처리)",
+        "target": "< 5.0초",
+        "achieved": "약 0.10초",
+        "status": "PASS"
+      },
+      {
+        "item": "다른 장병 ID 미노출",
+        "target": "미노출 100%",
+        "achieved": "0건 노출",
         "status": "PASS"
       }
     ],

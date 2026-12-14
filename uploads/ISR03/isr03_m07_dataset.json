@@ -3,28 +3,58 @@
   "hold_limit_s": 1800,
   "queue": [
     {
-      "flight_id": "FL0110",
-      "priority": "High",
-      "hostile_prob": 0.84,
-      "hash_ok": true,
-      "source_verified": true,
-      "reviews": 2
+      "id": "FL0032",
+      "grade": "High",
+      "p": 0.96,
+      "claim": "운용 주체: 적대 운용 가능성 높음",
+      "expected_status": "ADOPTED",
+      "required_reviews": 2
     },
     {
-      "flight_id": "FL0112",
-      "priority": "High",
-      "hostile_prob": 0.79,
-      "hash_ok": false,
-      "source_verified": true,
-      "reviews": 0
+      "id": "FL0112",
+      "grade": "High",
+      "p": 0.91,
+      "claim": "운용 주체: 적대 운용 가능성 높음",
+      "expected_status": "HOLD",
+      "note": "해시 변조 검출 후 보류"
     },
     {
-      "flight_id": "FL0115",
-      "priority": "Medium",
-      "hostile_prob": 0.52,
-      "hash_ok": true,
-      "source_verified": true,
-      "reviews": 1
+      "id": "FL0064",
+      "grade": "Medium",
+      "p": 0.51,
+      "claim": "운용 주체: 판단 보류",
+      "expected_status": "HOLD",
+      "note": "보류 기한(1800초) 초과 시 선임 분석관 상신"
+    },
+    {
+      "id": "FL0012",
+      "grade": "Medium",
+      "p": 0.44,
+      "claim": "이상 비행: 저고도·조종신호 두절",
+      "expected_status": "PENDING"
+    },
+    {
+      "id": "FL0180",
+      "grade": "Low",
+      "p": 0.21,
+      "claim": "이상 비행: 체류",
+      "expected_status": "REJECTED",
+      "note": "정상 측량 오탐 반려"
     }
+  ],
+  "actions": [
+    "ADOPT",
+    "HOLD",
+    "REJECT"
+  ],
+  "reason_min_len": {
+    "attribution_adopt": 20,
+    "default": 8
+  },
+  "required_reviews_for_attribution": 2,
+  "compare_targets": [
+    "HOLD_LIMIT_S=1800, 2인 교차 검토(운용 주체 채택 시 서로 다른 분석관 2명 + 20자 이상 근거) 일치 여부",
+    "자동 채택 건수 == 0건, AI/미검증/동일인 2차 채택 시도 WorkflowError 차단 여부",
+    "해시 체인 감사 로그 verify_log() == (True, -1) 및 보류 기한 초과 상신 확인"
   ]
 }

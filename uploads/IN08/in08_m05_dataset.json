@@ -1,0 +1,27 @@
+{
+  "project_id": "IN08",
+  "mission_id": "IN08_M05",
+  "mission_title": "모의 학습자 피드백 반영 개선 및 포트폴리오 3종 완성하기",
+  "description": "모의 신입사원 학습자 파일럿 피드백 10건(이해도 점수, 실습 완주 여부, 어려웠던 용어, 퀴즈 오답 문항, 자유 의견)을 분석해 취약 모듈과 문항을 개선하고 포트폴리오 3종을 완성하기 위한 데이터셋",
+  "security_notice": "모든 학습자 피드백은 교육용 가상 신입사원(L01~L10) 데이터입니다. 실제 직원의 인사·평가 데이터는 사용하지 않습니다.",
+  "summary_metrics": {
+    "total_learners": 10,
+    "episode_1_avg_understanding": 4.6,
+    "episode_2_avg_understanding": 3.4,
+    "episode_3_avg_understanding": 4.5,
+    "episode_2_practice_completion_rate": "60% (6/10명)",
+    "q4_correct_rate": "50% (5/10명)"
+  },
+  "pilot_feedbacks_10": [
+    { "learner_id": "L01", "ep1_score": 5, "ep2_score": 3, "ep3_score": 5, "ep2_practice_done": false, "wrong_quiz": ["Q4"], "hard_term": "없음", "comment": "2편 티켓 실습에서 '긴급'과 '일반' 우선순위를 무엇을 보고 나눠야 할지 기준이 안 적혀 있어 멈췄습니다." },
+    { "learner_id": "L02", "ep1_score": 4, "ep2_score": 4, "ep3_score": 4, "ep2_practice_done": true, "wrong_quiz": ["Q4"], "hard_term": "SLA", "comment": "Q4 문항에서 2번과 3번 선지가 둘 다 긴급 건처럼 보여서 헷갈렸어요." },
+    { "learner_id": "L03", "ep1_score": 5, "ep2_score": 3, "ep3_score": 5, "ep2_practice_done": false, "wrong_quiz": [], "hard_term": "없음", "comment": "2편 실습에 '긴급/일반 판별 기준' 예시가 2줄만 있어도 바로 채울 수 있을 것 같아요." },
+    { "learner_id": "L04", "ep1_score": 5, "ep2_score": 4, "ep3_score": 4, "ep2_practice_done": true, "wrong_quiz": ["Q4"], "hard_term": "없음", "comment": "1편 비유가 정말 쉬웠습니다. 다만 Q4 해설이 본문 어디에 근거하는지 한 줄 더 있으면 좋겠어요." },
+    { "learner_id": "L05", "ep1_score": 4, "ep2_score": 3, "ep3_score": 5, "ep2_practice_done": false, "wrong_quiz": ["Q4"], "hard_term": "Blocker", "comment": "2편 스탠드업 'Blocker(막힌 이슈)' 뜻이 본문에 한 번만 지나가서 살짝 헷갈렸고, 티켓 실습 우선순위 기준이 모호했습니다." },
+    { "learner_id": "L06", "ep1_score": 5, "ep2_score": 4, "ep3_score": 5, "ep2_practice_done": true, "wrong_quiz": [], "hard_term": "없음", "comment": "3편 슬랙 질문 3요소 실습이 실무에 바로 쓸 수 있어서 좋았습니다." },
+    { "learner_id": "L07", "ep1_score": 4, "ep2_score": 3, "ep3_score": 4, "ep2_practice_done": false, "wrong_quiz": ["Q4"], "hard_term": "없음", "comment": "2편 티켓 등록 실습에서 '희망 기한'과 '긴급도' 작성 힌트가 부족해 감으로 적었어요." },
+    { "learner_id": "L08", "ep1_score": 5, "ep2_score": 4, "ep3_score": 5, "ep2_practice_done": true, "wrong_quiz": [], "hard_term": "없음", "comment": "전체 38분 분량이라 첫날 점심 전후로 부담 없이 다 끝냈습니다." },
+    { "learner_id": "L09", "ep1_score": 4, "ep2_score": 3, "ep3_score": 4, "ep2_practice_done": true, "wrong_quiz": ["Q2"], "hard_term": "SLA", "comment": "1편은 좋았고 2편 본문에 '결제 오류=긴급, 단순 기능 개선=일반' 같은 예외 단서가 보강되면 Q4가 훨씬 명확할 것 같아요." },
+    { "learner_id": "L10", "ep1_score": 5, "ep2_score": 3, "ep3_score": 5, "ep2_practice_done": true, "wrong_quiz": [], "hard_term": "없음", "comment": "3편 대외비 AI 입력 금지 퀴즈가 기억에 오래 남습니다. 2편 실습 힌트만 보강하면 완벽할 듯!" }
+  ]
+}

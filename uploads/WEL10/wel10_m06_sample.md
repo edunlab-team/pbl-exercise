@@ -8,8 +8,8 @@
 
 ### 2. 가상 데이터셋 안내
 - 파일명: `wel10_m06_dataset.json`
-- `sbar_template`: SBAR 지휘관 브리핑 표준 서식
-- `handover_criteria`: 10개 인계 품질 검증 항목 및 상호 서명 규격
+- `briefing_protocol`: SBAR 지휘관 브리핑 표준 서식
+- `unexpected_questions` (3대 돌발 질문): 10개 인계 품질 검증 항목 및 상호 서명 규격
 
 ### 3. 세부 단계별 수행 가이드
 1. **SBAR 브리핑서 작성**: 개편 요지, 적용 기간, 결원 대응책, 피로 고위험자 지원책을 작성합니다.

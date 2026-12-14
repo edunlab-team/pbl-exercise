@@ -42,7 +42,7 @@ TRN01_project/
 
 ## 2. Google Colab / 로컬 환경 폴더 생성 방법
 
-노트북(`TRN01_student.ipynb` / `TRN01_solution.ipynb`)에서 코드를 실행하기 전 또는 저장 시 아래 명령으로 디렉토리를 자동 생성할 수 있습니다.
+학습자 실습 노트북(`trn01_m01~m10_student.ipynb` 또는 통합본 `TRN01_student.ipynb`)에서 코드를 실행하기 전 또는 저장 시 아래 명령으로 디렉토리를 자동 생성할 수 있습니다.
 
 ```python
 import os

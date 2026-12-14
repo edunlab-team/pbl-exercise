@@ -9,7 +9,8 @@
 ### 2. 가상 데이터셋 안내
 - 파일명: `sec08_m07_dataset.json`
 - 수록 데이터: 스트레스 주입 타임라인(T+0~T+15), 10대 위험 조치 판정 기준
-- 실습 도구: `SEC08_student.ipynb` (또는 `SEC08_workbook.ipynb`)
+- 학습자용 실습 워크북: `sec08_m07_student.ipynb` (통합 실습 시 `SEC08_student.ipynb`) — 코드 내 `# [작성 위치]` 주석 영역을 직접 채워 실행
+- 교관·평가관용 정답 완성 워크북: `sec08_m07_workbook.ipynb` (통합 확인 시 `SEC08_workbook.ipynb`) — `# [정답 예시]` 수록 (실습 완료 후 대조·채점용)
 
 ### 3. 검증 지표 및 PASS 기준
 - 비상 절차 전환 시간 1분 이내 달성

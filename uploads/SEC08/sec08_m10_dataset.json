@@ -29,5 +29,74 @@
     "교관 지침서",
     "휴대용 Pocket Guide",
     "MSEL 시나리오북"
+  ],
+  "instructor_guide_template": {
+    "sections": [
+      {
+        "section": "1. 훈련 개요 및 목표",
+        "required_fields": [
+          "대상 부대 유형",
+          "총 훈련 시간(27시간/5일)",
+          "안전·보안 통제 원칙(녹음·촬영 금지, 무접촉 EOD)"
+        ]
+      },
+      {
+        "section": "2. 사전 준비물 및 역할 편성",
+        "required_fields": [
+          "부서별 역할 카드 4종",
+          "초시계·기록표·SOP 체크표",
+          "MSEL 주입 카드 10종"
+        ]
+      },
+      {
+        "section": "3. 단계별 진행 및 통제 요령",
+        "required_fields": [
+          "사전 안전 브리핑(10분)",
+          "1차 Dry-run 및 스트레스 훈련 통제 기준",
+          "중지 명령(Stop-Training) 발효 조건"
+        ]
+      },
+      {
+        "section": "4. 채점 루브릭 및 PASS 판정",
+        "required_fields": [
+          "미션 1~10 정량 PASS 기준표",
+          "미션 4·미션 9 성과 수치 일치 확인표",
+          "HITL 검토·디버깅 평가 기준"
+        ]
+      },
+      {
+        "section": "5. 사후검토(AAR) 및 SOP 개정 주기",
+        "required_fields": [
+          "팩트체크 기반 4단계 AAR 진행 스크립트",
+          "반기/연간 보수 교육 및 개정 이력 관리란"
+        ]
+      }
+    ]
+  },
+  "feedback_reflection_template": [
+    {
+      "feedback_id": "FB-01",
+      "reviewer_team": "",
+      "target_chapter": "제1장~제5장 중 선택",
+      "comment_summary": "",
+      "adoption_status": "채택 / 부분채택 / 기각",
+      "action_taken_and_reason": ""
+    },
+    {
+      "feedback_id": "FB-02",
+      "reviewer_team": "",
+      "target_chapter": "",
+      "comment_summary": "",
+      "adoption_status": "",
+      "action_taken_and_reason": ""
+    },
+    {
+      "feedback_id": "FB-03",
+      "reviewer_team": "",
+      "target_chapter": "",
+      "comment_summary": "",
+      "adoption_status": "",
+      "action_taken_and_reason": ""
+    }
   ]
 }

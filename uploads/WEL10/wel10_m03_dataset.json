@@ -3,17 +3,588 @@
     "Unit_A": {
       "type": "GOP 격오지",
       "total": 8,
-      "violations_expected": 7
+      "violations_expected": 7,
+      "shift_patterns_7days": [
+        {
+          "day": 1,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 1,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "day": 1,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "A03",
+            "A04"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "A05",
+            "A06"
+          ]
+        }
+      ]
     },
     "Unit_B": {
       "type": "해안 소초",
       "total": 8,
-      "violations_expected": 9
+      "violations_expected": 9,
+      "shift_patterns_7days": [
+        {
+          "day": 1,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 1,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 1,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B01"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B01"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "B02",
+            "B03"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "B04",
+            "B05"
+          ]
+        }
+      ]
     },
     "Unit_C": {
       "type": "기지 경비대",
       "total": 8,
-      "violations_expected": 8
+      "violations_expected": 8,
+      "shift_patterns_7days": [
+        {
+          "day": 1,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 1,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C01",
+            "C03"
+          ]
+        },
+        {
+          "day": 1,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C01",
+            "C03"
+          ]
+        },
+        {
+          "day": 2,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C01",
+            "C03"
+          ]
+        },
+        {
+          "day": 3,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 4,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 5,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 6,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "주간",
+          "time": "08:00~16:00",
+          "assigned": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "전반야",
+          "time": "16:00~24:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        },
+        {
+          "day": 7,
+          "shift": "후반야",
+          "time": "00:00~08:00",
+          "assigned": [
+            "C04",
+            "C05"
+          ]
+        }
+      ]
     }
   },
   "msel_inject_events": [
@@ -21,7 +592,7 @@
       "id": "INJ-01",
       "time": "D+1 02:00",
       "type": "NORMAL",
-      "content": "정반야->후반야 정상 교대 및 지통실 인계 보고"
+      "content": "전반야->후반야 정상 교대 및 지통실 인계 보고"
     },
     {
       "id": "INJ-02",

@@ -1,16 +1,11 @@
 {
   "mission": "ISR03_M03",
   "rules": {
-    "turn_rate_dps": 30.0,
-    "hover_sec": 6,
-    "dive_m_5s": 30.0,
-    "xtrack_m": 200.0
-  },
-  "restricted_zone": {
-    "x_min": 400,
-    "x_max": 700,
-    "y_min": 400,
-    "y_max": 700
+    "turn_rate": 45.0,
+    "hover_speed": 1.5,
+    "hover_sec": 20,
+    "dive_m": 30.0,
+    "xtrack_m": 250.0
   },
   "flights": [
     {
@@ -973,5 +968,31 @@
         }
       ]
     }
+  ],
+  "nfz": {
+    "x": 2500.0,
+    "y": 2500.0,
+    "r": 700.0
+  },
+  "scenarios": {
+    "basic_5": [
+      "sharp_turn",
+      "hover",
+      "dive",
+      "deviation",
+      "nfz_entry"
+    ],
+    "hard_5": [
+      "infiltration",
+      "loiter",
+      "rc_silent",
+      "altitude_step",
+      "slow_drift"
+    ]
+  },
+  "compare_targets": [
+    "RULES 5개 임계값(turn_rate=45.0, hover_speed=1.5, hover_sec=20, dive_m=30.0, xtrack_m=250.0) 및 NFZ(2500, 2500, r=700) 일치 여부",
+    "기본 5종 이상 비행 탐지 재현율 >= 85% 및 오경보율(FPR)",
+    "은밀 침투 5종(hard_5)에서 규칙 기반 Baseline 한계(미탐) 확인"
   ]
 }

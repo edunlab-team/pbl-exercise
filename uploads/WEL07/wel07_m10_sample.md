@@ -19,7 +19,13 @@
 5. **[Step 5] 산출물 저장 및 정량 지표 확인:** 지정된 표준 디렉토리에 산출물을 저장하고 핵심 지표 충족 여부를 확인합니다.
 
 ### 4. 핵심 산출물 및 PASS 판정 체크리스트
-- **필수 산출물 경로:** `package/wel07_standard_training_package.md 및 교관 지침서`
+- **필수 산출물 경로:** `package/wel07_standard_training_package.md` (5개 장 및 교관 지침서 포함)
+- **표준 매뉴얼 5개 장 목차 및 선행 미션(M01~M09) 9개 필수 파일 매핑:**
+  - **제1장 훈련 개요 및 교리적 배경:** `docs/wel07_baseline_assessment.md` (M01)
+  - **제2장 표준작전절차(SOP) 본문:** `sop/wel07_field_checklist.md` (M02), `reports/wel07_handover_protocol.md` (M06)
+  - **제3장 실전 모의 시나리오 및 MSEL:** `scenarios/wel07_msel_scenario.md` (M03), `logs/wel07_dryrun_execution_log.md` (M04), `logs/wel07_stress_drill_results.md` (M07)
+  - **제4장 평가 체크리스트 및 관측 서식:** `docs/wel07_cross_verification_sheet.md` (M05), `aar/wel07_aar_session_minutes.md` (M08), `eval/wel07_rerun_performance_comparison.md` (M09)
+  - **제5장 교관 및 안전통제관 지침서:** 준비물·안전 통제·시간표·5단계 관찰 평가 루브릭·타 부대 검토 의견 처리표·군의관 감수 확인서·개정 관리표
 - **PASS 판정 기준:**
   - [ ] 데이터셋의 모든 가상 항목이 누락 없이 분석 및 반영되었는가?
   - [ ] 군진의학 전훈 및 TCCC 원칙에 부합하며 비현실적 절차가 배제되었는가?

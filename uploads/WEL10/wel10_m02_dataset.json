@@ -9,8 +9,8 @@
     {
       "rule_id": "R2",
       "name": "근무 간 최소 휴식",
-      "threshold": "최소 12시간 연속 휴식",
-      "formula": "TIME_DIFF(NEXT_START, PREV_END) >= 12h"
+      "threshold": "최소 8시간 이상 연속 휴식(권장 12시간)",
+      "formula": "TIME_DIFF(NEXT_START, PREV_END) >= 8h"
     },
     {
       "rule_id": "R3",
@@ -21,8 +21,8 @@
     {
       "rule_id": "R4",
       "name": "근무조 최소 인원",
-      "threshold": "지통실 2명, 초소당 2명",
-      "formula": "SHIFT_WORKERS >= 4"
+      "threshold": "평시 슬롯당 최소 2명(2인 1조 원칙)",
+      "formula": "SHIFT_WORKERS >= 2"
     }
   ],
   "pocket_card_template": {

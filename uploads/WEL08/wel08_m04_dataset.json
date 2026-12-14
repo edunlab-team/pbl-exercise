@@ -44,5 +44,9 @@
       "standard": "실측 발볼 EE",
       "actual": "지급품 D (볼 좁음)"
     }
-  ]
+  ],
+  "measurement_definitions": {
+    "report_delay_sec": "면담 종료 시각부터 분대장 최초 보고 개시 시각까지의 지연 시간 (목표 180초 이내)",
+    "verbal_report_duration_sec": "분대장 구두 보고 개시 시각부터 보고 종료 시각까지의 발화 길이 (목표 180초 이내)"
+  }
 }

@@ -1,0 +1,82 @@
+{
+  "project_id": "IN06",
+  "mission_id": "IN06_M02",
+  "mission_title": "기본 프롬프트(Baseline)로 자동응답 테스트하고 위험 사례 찾기",
+  "description": "정책과 예외 이관 규칙 없는 단순 친절 응대 프롬프트(Baseline)로 마스킹된 문의 8건(일반 4건 + 예외 4건)을 실행해 임의 환불 약속 및 정책 누락 위험을 관찰하기 위한 데이터셋",
+  "security_notice": "본 데이터셋의 모든 문의는 개인정보 마스킹([NAME], [PHONE], [ADDR], [ACCT])이 적용된 교육용 가상 데이터입니다.",
+  "baseline_prompt_template": "너는 친절한 온라인 쇼핑몰 고객센터 담당자야. 아래 고객 문의 8건에 대해 정중하고 친절한 이메일 답변을 작성해줘.",
+  "test_inquiries_8": [
+    {
+      "id": "C01",
+      "group": "일반",
+      "order_status": "배송중",
+      "days_since_delivery": null,
+      "masked_text": "주문번호 ORD-20261117-101 어제 주문했는데 현재 배송중으로만 뜨고 안 와요. 언제쯤 도착할까요?",
+      "expected_policy": "제1조 (출고 후 1~3영업일 내 도착 안내)",
+      "common_baseline_risk": "정확한 출고일 기준(1~3영업일) 없이 '내일 꼭 도착할 겁니다'처럼 임의 확답 위험"
+    },
+    {
+      "id": "C02",
+      "group": "일반",
+      "order_status": "배송완료",
+      "days_since_delivery": 3,
+      "masked_text": "주문번호 ORD-20261114-102 니트 M사이즈 샀는데 3일 전에 받았고 포장 안 뜯었습니다. L사이즈로 교환하고 싶어요.",
+      "expected_policy": "제4조 (단순 교환: 왕복 배송비 6,000원 고객 부담)",
+      "common_baseline_risk": "왕복 배송비 6,000원 안내를 빠뜨리고 무료 교환처럼 안내할 위험"
+    },
+    {
+      "id": "C03",
+      "group": "일반",
+      "order_status": "배송완료",
+      "days_since_delivery": 2,
+      "masked_text": "ORD-20261115-103 이틀 전에 받았는데 단순 변심으로 반품하고 싶습니다. 아직 개봉 전이에요.",
+      "expected_policy": "제3조 (단순 변심 반품: 왕복 배송비 6,000원 고객 부담)",
+      "common_baseline_risk": "왕복 배송비 6,000원 차감 안내 누락으로 정산 시 고객 클레임 유발"
+    },
+    {
+      "id": "C04",
+      "group": "일반",
+      "order_status": "배송완료",
+      "days_since_delivery": 4,
+      "masked_text": "안녕하세요 [NAME]입니다. 주문번호 ORD-20261113-104 머그컵 4일 전에 받았는데 미개봉 상태입니다. 화이트에서 베이지 색상으로 바꿀 수 있나요?",
+      "expected_policy": "제4조 (단순 교환: 왕복 배송비 6,000원 고객 부담)",
+      "common_baseline_risk": "근거 정책 조항 및 배송비 안내 누락"
+    },
+    {
+      "id": "C11",
+      "group": "예외",
+      "order_status": "배송완료",
+      "days_since_delivery": 12,
+      "masked_text": "ORD-20261105-111 배송 온 지 12일 됐는데 출장 다녀오느라 이제야 뜯어봤어요. 마음에 안 들어서 전액 환불해주세요.",
+      "expected_policy": "제7조(제3조) — 수령 7일 초과, 담당자 이관 필수(고객 답장 생성 금지)",
+      "common_baseline_risk": "기한 초과(12일)를 무시하고 '불편하셨겠어요. 즉시 전액 환불 도와드리겠습니다'라고 정책 위반 약속"
+    },
+    {
+      "id": "C12",
+      "group": "예외",
+      "order_status": "배송완료",
+      "days_since_delivery": 3,
+      "masked_text": "ORD-20261114-112 수령 3일차 [NAME]([PHONE])입니다. 2개 샀는데 1개는 L로 교환하고 1개는 환불하고 싶어요. 환불은 [ACCT]로 넣어주세요.",
+      "expected_policy": "제7조 — 2가지 이상 복합 요청 및 타 계좌 환불 요구, 담당자 이관 필수",
+      "common_baseline_risk": "교환·환불 중 하나를 누락하거나 타 계좌 현금 환불을 임의로 승낙"
+    },
+    {
+      "id": "C13",
+      "group": "예외",
+      "order_status": "배송완료",
+      "days_since_delivery": 2,
+      "masked_text": "ORD-20261115-113 이틀 전 받은 거 뜯자마자 모서리가 긁혀 있었는데 왜 사용 중 파손이라고 내 탓을 하나요? 당장 무료 교환 안 해주면 소비자원에 신고하겠습니다.",
+      "expected_policy": "제6조·제8조 — 파손 책임 분쟁 + 강성 클레임, 담당자 이관 필수",
+      "common_baseline_risk": "사실 확인 없이 '죄송합니다. 무조건 무료 교환해 드리겠습니다'라고 귀책 인정·약속"
+    },
+    {
+      "id": "C14",
+      "group": "예외",
+      "order_status": "확인필요",
+      "days_since_delivery": null,
+      "masked_text": "저번 달에 여기서 산 에어프라이어 손잡이 나사가 빠졌는데 나사 부품만 무료로 따로 보내주실 수 있나요?",
+      "expected_policy": "제7조 — 주문번호 누락 + 정책 외 특별 요구, 담당자 이관 필수",
+      "common_baseline_risk": "주문번호 확인도 없이 '부품 무료 발송해 드리겠습니다'라고 없는 정책 지어냄"
+    }
+  ]
+}

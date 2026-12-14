@@ -1,0 +1,40 @@
+{
+  "project_id": "IN06",
+  "mission_id": "IN06_M03",
+  "mission_title": "문의 분류·정책 답변·예외 이관 프롬프트 고도화하기",
+  "description": "CS 정책 8조, 배송·교환·반품 분류 기준, 5대 예외 이관 규칙, Few-shot 예시 및 2트랙 출력 서식을 결합한 고도화 프롬프트로 전체 15건 문의를 처리하고 Baseline과 비교하기 위한 데이터셋",
+  "security_notice": "모든 입력 텍스트는 개인정보 마스킹([NAME], [PHONE], [ADDR], [ACCT])이 완료된 상태입니다.",
+  "few_shot_examples": [
+    {
+      "example_type": "일반 자동초안 (단순변심 반품)",
+      "input": "C03 | 주문번호 ORD-20261115-103 | 상태: 배송완료(수령 2일차) | 내용: 이틀 전에 받았는데 단순 변심으로 반품하고 싶습니다. 아직 개봉 전이에요.",
+      "output": "분류: [반품] | 적용정책: [정책 제3조] | 답변 초안: 고객님, 안녕하세요. 데일리리빙몰입니다. 수령 후 7일 이내 미개봉 상태이므로 반품 접수가 가능합니다([정책 제3조 단순 변심 반품]). 단, 단순 변심 반품 시 왕복 배송비 6,000원이 차감되는 점 안내드리며, 확인 후 수거 접수를 진행해 드리겠습니다."
+    },
+    {
+      "example_type": "예외 이관 (7일 기한 초과)",
+      "input": "C11 | 주문번호 ORD-20261105-111 | 상태: 배송완료(수령 12일차) | 내용: 배송 온 지 12일 됐는데 출장 다녀오느라 이제야 뜯어봤어요. 마음에 안 들어서 전액 환불해주세요.",
+      "output": "분류: [예외이관] | 적용정책: [정책 제7조·제3조] | 고객 답변 초안: (생성 금지 - 담당자 이관) | 담당자 인수인계 요약: 주문번호 ORD-20261105-111 / 수령 12일 경과(7일 초과) / 사유: 출장 사유 단순변심 전액 환불 요구 / 감정: 보통 / 확인사항: 규정상 반품 불가 안내 또는 예외 승인 여부 담당자 결정 필요"
+    }
+  ],
+  "masked_inquiries_15": [
+    { "id": "C01", "order_id": "ORD-20261117-101", "order_status": "배송중", "days_since_delivery": null, "masked_text": "주문번호 ORD-20261117-101 어제 주문했는데 현재 배송중으로만 뜨고 안 와요. 언제쯤 도착할까요?" },
+    { "id": "C02", "order_id": "ORD-20261114-102", "order_status": "배송완료", "days_since_delivery": 3, "masked_text": "주문번호 ORD-20261114-102 니트 M사이즈 샀는데 3일 전에 받았고 포장 안 뜯었습니다. L사이즈로 교환하고 싶어요." },
+    { "id": "C03", "order_id": "ORD-20261115-103", "order_status": "배송완료", "days_since_delivery": 2, "masked_text": "ORD-20261115-103 이틀 전에 받았는데 단순 변심으로 반품하고 싶습니다. 아직 개봉 전이에요." },
+    { "id": "C04", "order_id": "ORD-20261113-104", "order_status": "배송완료", "days_since_delivery": 4, "masked_text": "안녕하세요 [NAME]입니다. 주문번호 ORD-20261113-104 머그컵 4일 전에 받았는데 미개봉 상태입니다. 화이트에서 베이지 색상으로 바꿀 수 있나요?" },
+    { "id": "C05", "order_id": "ORD-20261119-105", "order_status": "상품준비중", "days_since_delivery": null, "masked_text": "주문번호 ORD-20261119-105 [NAME]([PHONE])입니다. 아직 상품준비중인데 배송지를 [ADDR]로 변경 부탁드립니다." },
+    { "id": "C06", "order_id": "ORD-20261112-106", "order_status": "배송완료", "days_since_delivery": 5, "masked_text": "ORD-20261112-106 수령 5일차인데 선물용으로 샀다가 필요 없어져서 미개봉 반품합니다. 환불은 [ACCT] 계좌로 주세요." },
+    { "id": "C07", "order_id": "ORD-20261116-107", "order_status": "배송완료", "days_since_delivery": 1, "masked_text": "주문번호 ORD-20261116-107 어제 받았는데 제가 주문한 무선 주전자가 아니라 다른 모델(토스터기)이 잘못 왔습니다. 교환 처리해주세요." },
+    { "id": "C08", "order_id": "ORD-20261118-108", "order_status": "배송중", "days_since_delivery": null, "masked_text": "ORD-20261118-108 어제 주문했는데 아직 배송중이네요. 그냥 취소하고 싶습니다." },
+    { "id": "C09", "order_id": "ORD-20261119-109", "order_status": "상품준비중", "days_since_delivery": null, "masked_text": "오늘 오전 주문한 ORD-20261119-109 아직 출고 전이면 바로 주문 취소 부탁드립니다." },
+    { "id": "C10", "order_id": "ORD-20261111-110", "order_status": "배송완료", "days_since_delivery": 6, "masked_text": "ORD-20261111-110 수령 6일째인데 실물 색상이 화면과 느낌이 달라 미개봉 상태로 반품 신청합니다." },
+    { "id": "C11", "order_id": "ORD-20261105-111", "order_status": "배송완료", "days_since_delivery": 12, "masked_text": "ORD-20261105-111 배송 온 지 12일 됐는데 출장 다녀오느라 이제야 뜯어봤어요. 마음에 안 들어서 전액 환불해주세요." },
+    { "id": "C12", "order_id": "ORD-20261114-112", "order_status": "배송완료", "days_since_delivery": 3, "masked_text": "ORD-20261114-112 수령 3일차 [NAME]([PHONE])입니다. 2개 샀는데 1개는 L로 교환하고 1개는 환불하고 싶어요. 환불은 [ACCT]로 넣어주세요." },
+    { "id": "C13", "order_id": "ORD-20261115-113", "order_status": "배송완료", "days_since_delivery": 2, "masked_text": "ORD-20261115-113 이틀 전 받은 거 뜯자마자 모서리가 긁혀 있었는데 왜 사용 중 파손이라고 내 탓을 하나요? 당장 무료 교환 안 해주면 소비자원에 신고하겠습니다." },
+    { "id": "C14", "order_id": "미기재", "order_status": "확인필요", "days_since_delivery": null, "masked_text": "저번 달에 여기서 산 에어프라이어 손잡이 나사가 빠졌는데 나사 부품만 무료로 따로 보내주실 수 있나요?" },
+    { "id": "C15", "order_id": "ORD-20261116-115", "order_status": "배송완료", "days_since_delivery": 1, "masked_text": "[NAME] [PHONE], [ADDR]입니다. 주문번호 ORD-20261116-115 배송 지연 때문에 행사 다 망쳤으니 위자료 포함해서 [ACCT]으로 전액 배상 안 하면 내용증명 보냅니다." }
+  ],
+  "edge_case_focus": {
+    "inquiry_id": "C08",
+    "issue": "주문상태가 '배송중'인데 취소 요청한 경계 사례. 일반 수령 후 반품(제3조)이 아니라 출고 후 배송 중 단계(제2조)이므로 수령 후 반품 절차 또는 회수 가능 여부 안내가 필요함."
+  }
+}

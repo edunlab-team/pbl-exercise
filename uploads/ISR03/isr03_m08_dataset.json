@@ -2,22 +2,40 @@
   "mission": "ISR03_M08",
   "scenarios": [
     {
-      "name": "baseline_1x",
-      "n_flights": 50,
-      "corrupt_ratio": 0.0,
-      "budget_ms": 5000
+      "name": "평시 40건(기준)",
+      "n_flights": 40,
+      "broken_ratio": 0.0,
+      "noisy_ratio": 0.0,
+      "budget_ms": 1000000000
     },
     {
-      "name": "surge_500pct",
-      "n_flights": 250,
-      "corrupt_ratio": 0.05,
-      "budget_ms": 5000
+      "name": "500% 증가 (240건)",
+      "n_flights": 240,
+      "broken_ratio": 0.0,
+      "noisy_ratio": 0.0,
+      "budget_ms": 1000000000
     },
     {
-      "name": "low_budget",
-      "n_flights": 250,
-      "corrupt_ratio": 0.05,
+      "name": "240건 + 손상·잡음 로그",
+      "n_flights": 240,
+      "broken_ratio": 0.05,
+      "noisy_ratio": 0.3,
+      "budget_ms": 1000000000
+    },
+    {
+      "name": "240건 + 처리 예산 부족",
+      "n_flights": 240,
+      "broken_ratio": 0.0,
+      "noisy_ratio": 0.0,
       "budget_ms": 1200
     }
+  ],
+  "chunk_size": 40,
+  "degrade_budget_ratio": 0.6,
+  "memory_leak_limit_mb": 5.0,
+  "compare_targets": [
+    "4개 부하 시나리오(40건 기준, 240건 500% 증가, 손상 5%·잡음 30%, 예산 1200ms) 일치 여부",
+    "시스템 다운 0건, 데이터 유실률 0.0%(처리 + 격리 == 수신)",
+    "예산 60% 초과 시 성능저하 모드(ML 지연처리) 전환 및 5회 반복 메모리 증가폭 5MB 이내"
   ]
 }

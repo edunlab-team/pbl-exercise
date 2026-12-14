@@ -3,12 +3,22 @@
 
 ### 1. 미션 목표
 - **과업 개요**: 확장 칼만 필터(EKF)와 헝가리안 GNN 데이터 연관을 통한 10종 복합 위협 추적
-- **개발 환경**: Python 3.9+ 및 Google Colab 환경 (`OPS02_student.ipynb`, `OPS02_solution.ipynb`)
+- **개발 환경**: Python 3.9+ 및 Google Colab 환경 ([학습자용] `ops02_m04_student.ipynb` / 통합본 `OPS02_student.ipynb` · [교관·평가관 전용] `ops02_m04_solution.ipynb`)
 - **최종 산출물**: `src/models/ops02_advanced_detector.py, 예외 탐지 테스트 결과`
 
 ### 2. 가상 데이터셋 안내
 - **참조 데이터 파일**: `ops02_m04_dataset.json`
 - **군사 보안 유의사항**: 본 실습에 사용되는 모든 좌표, 센서 제원, 비행 궤적은 가상 좌표계(원점 기준 km 단위) 기반의 교육용 모의 데이터이며 실제 군사 작전 기밀과 무관합니다.
+
+### 2-1. 사전 확인: 데이터 구조 및 노트북 구현 대상 함수 (AI 활용 전 필수)
+- **데이터셋(`ops02_m04_dataset.json`) 주요 키**: `ekf_params` (초기 EKF 파라미터), `evaluation_scenarios` (10종 시나리오), `target_performance` (목표 지표)
+- **노트북 핵심 자료구조**: 상태벡터 `x = [px, py, vx, vy]` (4차원), 공분산 `P` (4×4), 경보 `rep` (`sensor`, `range_km`, `az_deg`, `sr`, `saz`)
+- **직접 구현 대상 함수 (`# [TODO : 학생 실습]` 수정 범위)**:
+  - `ekf_predict(x, P, dt, q) -> tuple[np.ndarray, np.ndarray]`: 등속도(CV) 상태·공분산 예측
+  - `h_polar(x, spos) -> tuple[np.ndarray, np.ndarray]`: 극좌표 관측 예측 `[r, arctan2(dx, dy)]` 및 2×4 야코비안 `H` 계산
+  - `innovation(x, P, rep) -> tuple[np.ndarray, np.ndarray, np.ndarray, float]`: 잔차 `y`(방위 `-π~π` 래핑)·`H`·`S`·`NIS` 계산
+- **사전 제공 유틸리티 (수정 불필요)**: `_targets()`, `make_scenario()`, `prepare()`, `Tracker`, `run_tracker()`, `label_track()`, `evaluate()`
+- **AI 프롬프트 작성 원칙**: AI에게 코드를 요청할 때 위 **데이터셋 필드명·구현 대상 함수 시그니처·반환 형식**을 함께 명시해야 기존 노트북 코드와 충돌 없이 바로 실행·검증할 수 있습니다.
 
 ### 3. 세부 단계별 수행 가이드
 1. **데이터 로드 및 요구 규격 분석**: 제공된 데이터셋을 파싱하고 입출력 필드의 무결성을 점검합니다.

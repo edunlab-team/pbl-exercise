@@ -1,0 +1,77 @@
+{
+  "project_id": "IN09",
+  "mission_id": "IN09_M04",
+  "mission_title": "전사문 대조표 검증 및 미지정 담당자·기한 팀 확정하기(HITL)",
+  "description": "M03에서 추출된 결정 10건·할 일 15건 전체를 전사문 원문과 1:1 대조해 오독(공동 담당자 누락 등)을 수정하고, 미지정 5건에 대해 사람(HITL)이 담당자·기한·보류를 확정하기 위한 데이터셋",
+  "security_notice": "본 데이터셋은 교육용 가상 데이터입니다. 실제 기업의 비공개 회의 녹취록 및 군 민감정보(부대명·위치·병력·장비·작전정보·실제 부대 회의록 및 근무표)는 입력하지 않습니다.",
+  "extracted_summary_counts": {
+    "decisions": 10,
+    "action_items_total": 15,
+    "confirmed_initially": 10,
+    "tbd_detected": 5
+  },
+  "sample_verification_items": [
+    {
+      "item_id": "AI-01",
+      "meeting_id": "M-01",
+      "ai_extracted_task": "로그인 화면 디자인 수정",
+      "ai_owner": "박지민",
+      "ai_due": "2026-11-18",
+      "transcript_quote": "[04:12] 지민: \"로그인 화면 디자인 수정은 제가 이번 주 수요일까지 완료해서 피그마에 올리겠습니다.\"",
+      "verification_status": "일치",
+      "correction": "-"
+    },
+    {
+      "item_id": "AI-04",
+      "meeting_id": "M-01",
+      "ai_extracted_task": "API 연동 테스트",
+      "ai_owner": "이태호",
+      "ai_due": "2026-11-20",
+      "transcript_quote": "[09:05] 태호: \"API 연동 테스트는 이번 주 금요일까지 유나 님이랑 같이 볼게요.\"",
+      "verification_status": "수정",
+      "correction": "공동 담당자 '최유나' 누락 확인 → '이태호, 최유나'로 보완"
+    }
+  ],
+  "tbd_items_5": [
+    {
+      "item_id": "AI-03",
+      "meeting_id": "M-01",
+      "task": "성능 테스트 데이터 생성",
+      "tbd_status": "담당자·기한 모두 미지정",
+      "quote": "[11:30] 태호: \"성능 테스트 데이터도 하나 만들어둬야 할 것 같은데.\"",
+      "suggested_hitl_resolution": "이태호 담당 / 2026-11-21 확정"
+    },
+    {
+      "item_id": "AI-06",
+      "meeting_id": "M-01",
+      "task": "에러 메시지 문구 가이드 정리",
+      "tbd_status": "담당자·기한 모두 미지정",
+      "quote": "[16:00] 지민: \"참고로 에러 메시지 문구 가이드도 누군가 한번 정리하면 좋겠네요.\"",
+      "suggested_hitl_resolution": "박지민 담당 / 2026-11-22 확정"
+    },
+    {
+      "item_id": "AI-09",
+      "meeting_id": "M-02",
+      "task": "다국어 번역 검토",
+      "tbd_status": "담당자·기한 모두 미지정",
+      "quote": "[10:30] 유나: \"다국어 번역 검토도 한번 해야 하는데 조만간 챙겨봐야죠.\"",
+      "suggested_hitl_resolution": "1차 배포 이후로 연기 합의 → 보류 (차기 스프린트)"
+    },
+    {
+      "item_id": "AI-13",
+      "meeting_id": "M-03",
+      "task": "배포 후 모니터링 담당표 작성",
+      "tbd_status": "담당자·기한 모두 미지정",
+      "quote": "[08:55] 유나: \"배포 후 모니터링 담당표도 정해야 하는데, 일단 누가 맡을지 나중에 정하고 할 일엔 올려두죠.\"",
+      "suggested_hitl_resolution": "최유나 담당 / 2026-11-23 확정"
+    },
+    {
+      "item_id": "AI-14",
+      "meeting_id": "M-03",
+      "task": "보안 취약점 스캔 결과 리포트 공유",
+      "tbd_status": "기한 미지정 (담당: 박지민)",
+      "quote": "[11:20] 태호: \"보안 취약점 스캔 결과 리포트 공유는 박지민 님이 맡아주시되 날짜는 추후에 보죠.\"",
+      "suggested_hitl_resolution": "박지민 담당 / 2026-11-23 확정"
+    }
+  ]
+}

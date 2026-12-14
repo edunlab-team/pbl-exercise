@@ -3,12 +3,21 @@
 
 ### 1. 미션 목표
 - **과업 개요**: 원시 경보 지도와 AI 융합 지도 나란히 표출 및 방어 취약 구역 침투 긴급 강조 UI 구현
-- **개발 환경**: Python 3.9+ 및 Google Colab 환경 (`OPS02_student.ipynb`, `OPS02_solution.ipynb`)
+- **개발 환경**: Python 3.9+ 및 Google Colab 환경 ([학습자용] `ops02_m06_student.ipynb` / 통합본 `OPS02_student.ipynb` · [교관·평가관 전용] `ops02_m06_solution.ipynb`)
 - **최종 산출물**: `src/ui/ops02_dashboard.py, 화면 캡처 및 프로파일 로그`
 
 ### 2. 가상 데이터셋 안내
 - **참조 데이터 파일**: `ops02_m06_dataset.json`
 - **군사 보안 유의사항**: 본 실습에 사용되는 모든 좌표, 센서 제원, 비행 궤적은 가상 좌표계(원점 기준 km 단위) 기반의 교육용 모의 데이터이며 실제 군사 작전 기밀과 무관합니다.
+
+### 2-1. 사전 확인: 데이터 구조 및 노트북 구현 대상 함수 (AI 활용 전 필수)
+- **데이터셋(`ops02_m06_dataset.json`) 주요 키**: `cop_layers` (4패널 레이어), `dashboard_kpi_targets` (렌더링/응답 목표), `defense_zone_radius_km` (방어 반경)
+- **노트북 핵심 자료구조**: 추적기 `trk` (`trk.all_tracks()`의 `id`, `x`, `scans`, `truths`, `sensors`, `confirmed`, `grade`)
+- **직접 구현 대상 함수 (`# [TODO : 학생 실습]` 수정 범위)**:
+  - `grade(t) -> str`: 참여 센서 `>=2`, 스캔당 보고 `>=1.5`, 유지 스캔 `>=5` 기준 `'High'`/`'Med'` 판정
+  - `on_select(tid) -> dict`: 항적 선택 시 `{id, grade, sensors, speed_mps, last_pos}` 요약 카드 반환
+- **사전 제공 유틸리티 (수정 불필요)**: `_targets()`, `make_scenario()`, `prepare()`, `ekf_predict()`, `h_polar()`, `innovation()`, `Tracker`, `run_tracker()`, `evaluate()`
+- **AI 프롬프트 작성 원칙**: AI에게 코드를 요청할 때 위 **데이터셋 필드명·구현 대상 함수 시그니처·반환 형식**을 함께 명시해야 기존 노트북 코드와 충돌 없이 바로 실행·검증할 수 있습니다.
 
 ### 3. 세부 단계별 수행 가이드
 1. **데이터 로드 및 요구 규격 분석**: 제공된 데이터셋을 파싱하고 입출력 필드의 무결성을 점검합니다.

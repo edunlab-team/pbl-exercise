@@ -1,6 +1,6 @@
 {
   "mission": "ISR03_M01",
-  "note": "교육용 가상 샘플(정상 + 오류 주입)",
+  "note": "교육용 가상 샘플(정상 + 오류 주입) — M01 SCHEMA(필드 19개) 규격 동기화",
   "valid_samples": [
     {
       "flight_id": "FL1001",
@@ -879,5 +879,42 @@
         }
       ]
     }
+  ],
+  "schema_summary": {
+    "required_top_fields": [
+      "flight_id",
+      "n_records",
+      "collection",
+      "tactical",
+      "attribution",
+      "records"
+    ],
+    "total_spec_fields": 19,
+    "attribution_allowed_status": [
+      "unassessed"
+    ],
+    "record_fields": [
+      "t",
+      "x_m",
+      "y_m",
+      "alt_m",
+      "speed_mps",
+      "heading_deg",
+      "rc_link",
+      "gps_sats",
+      "hdop"
+    ],
+    "expected_fault_types": [
+      "형식 오류",
+      "범위 초과",
+      "필수 필드 누락",
+      "수집 단계 단정 기재",
+      "원본 해시 불일치"
+    ]
+  },
+  "compare_targets": [
+    "정상 샘플 검증 오류 건수 == 0건",
+    "주입 오류 5종 + 원본 해시 불일치 검출 여부",
+    "attribution.status == 'unassessed' 강제 검증 여부"
   ]
 }

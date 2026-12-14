@@ -1,7 +1,7 @@
 {
   "mission": "ISR03_M04",
   "window_sec": 30,
-  "quantile": 0.98,
+  "quantile": 0.999,
   "flights": [
     {
       "flight_id": "FL4001",
@@ -1053,5 +1053,12 @@
         }
       ]
     }
+  ],
+  "step_sec": 10,
+  "k_clusters": 4,
+  "compare_targets": [
+    "window_feats 창 크기(win=30, step=10) 및 FlightAnomalyModel(q=0.999, k=4) 일치 여부",
+    "규칙 단독 vs 하이브리드(규칙+KMeans+IsolationForest) 재현율·F1·ROC-AUC 비교",
+    "은밀 침투·저고도 배회 등 고난도 5종 탐지 개선 폭 확인"
   ]
 }

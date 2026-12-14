@@ -1,0 +1,120 @@
+{
+  "project_id": "IN02",
+  "mission_id": "IN02_M04",
+  "mission_title": "동향 대시보드 정리 및 변경 알림·루머의 담당자 승인(HITL)",
+  "description": "AI가 분류한 동향 결과를 마케팅 팀용 경쟁사 신제품 동향 대시보드로 구성하고, 변경 알림 후보(AL-01~AL-06) 및 루머(RM-01~RM-02)를 기사 원문과 1:1 대조해 담당자가 최종 승인·반려·보류를 확정하기 위한 데이터셋",
+  "security_notice": "모든 변경 알림 및 브리핑 메시지는 교육용 가상 데이터셋을 기반으로 작성하며, 실제 기업의 대외비 경쟁 대응 전략은 외부 AI에 입력하지 않습니다. 또한 실제 개인정보(성명·연락처·이메일·사번·군번 등)와 군 관련 민감정보(부대명·위치·병력·장비·작전정보·실제 근무표 등)는 어떠한 경우에도 외부 AI에 입력하지 않습니다.",
+  "reference_date": "2026-11-18",
+  "dashboard_summary_banner": {
+    "new_releases": 3,
+    "confirmed_changes": 4,
+    "suppressed_repeats": 6,
+    "isolated_rumors": 2
+  },
+  "confirmed_product_status_board": [
+    {
+      "competitor": "A사 (네오일렉트로닉스)",
+      "product": "네오워치3",
+      "latest_features_and_price": "혈압 측정 센서, 온디바이스 AI 수면 코칭, 배터리 72시간 / 450,000원",
+      "latest_launch_date": "2027-01 (1개월 연기 반영)",
+      "status": "출시 일정 변경",
+      "credibility_tier": "High (N01·N04)"
+    },
+    {
+      "competitor": "B사 (오빗클라우드)",
+      "product": "오빗클라우드 AI Pro",
+      "latest_features_and_price": "사내 문서 검색(RAG), 한국어 회의록 요약 + 실시간 다국어 동시통역 / 월 24,000원(20% 인하 반영)",
+      "latest_launch_date": "2026-12",
+      "status": "기능 추가 & 가격 인하",
+      "credibility_tier": "High (N05·N08·N11)"
+    },
+    {
+      "competitor": "C사 (모션로보틱스)",
+      "product": "모션홈 AI 허브 S2",
+      "latest_features_and_price": "음성·제스처 동시 인식, 가전 대기전력 AI 자동 차단 / 290,000원",
+      "latest_launch_date": "2026-12-15 (온라인 단독 선출시) / 2027-01 (오프라인)",
+      "status": "출시 채널 변경",
+      "credibility_tier": "High (N09·N13)"
+    }
+  ],
+  "hitl_review_candidates": [
+    {
+      "review_id": "AL-01",
+      "type": "변경 알림 후보",
+      "article_id": "N04",
+      "competitor_product": "A사 네오워치3",
+      "ai_proposed_alert": "네오워치3 출시 12월 -> 내년 1월(2027-01)로 1개월 연기",
+      "source_excerpt": "[B경제 공식 인터뷰 | 2026-11-10] A사 제품총괄 부사장은 공식 인터뷰에서 \"혈압 센서 핵심 부품 수급 문제와 품질 최종 검수 일정으로 인해 당초 12월 예정이었던 네오워치3 국내 출시를 내년 1월로 연기한다\"고 밝혔다.",
+      "credibility_tier": "High"
+    },
+    {
+      "review_id": "AL-02",
+      "type": "변경 알림 후보",
+      "article_id": "N12",
+      "competitor_product": "B사 오빗클라우드",
+      "ai_proposed_alert": "클라우드 요금 개편 (월 18,000원 요금제 신규 언급)",
+      "source_excerpt": "[클라우드위클리 | 2026-11-15] 기존 1세대 기본형인 '오빗클라우드 스탠다드'는 종전과 동일하게 월 18,000원 요금제로 유지되며, 12월 출시될 신형 '오빗클라우드 AI Pro'는 최근 인하된 월 24,000원에...",
+      "credibility_tier": "Med"
+    },
+    {
+      "review_id": "AL-03",
+      "type": "변경 알림 후보",
+      "article_id": "N08",
+      "competitor_product": "B사 오빗클라우드 AI Pro",
+      "ai_proposed_alert": "핵심 기능 추가: 영어·일본어·중국어 실시간 다국어 동시통역 및 다국어 회의 요약 기본 탑재 확정",
+      "source_excerpt": "[공식공지 | 2026-11-13] 기존 발표 기능(RAG·한국어 회의록 요약) 외에 '영어·일본어·중국어 실시간 다국어 동시통역 및 다국어 회의 요약' 기능을 추가 비용 없이 기본 탑재하기로 최종 확정했다.",
+      "credibility_tier": "High"
+    },
+    {
+      "review_id": "AL-04",
+      "type": "변경 알림 후보",
+      "article_id": "N14",
+      "competitor_product": "C사 모션홈 AI 허브 S2",
+      "ai_proposed_alert": "가전 대기전력 차단 기능이 '에코 모드' 신규 기능으로 변경됨",
+      "source_excerpt": "[스마트라이프리뷰 | 2026-11-17] 말과 손짓을 동시에 알아듣는 똑똑한 제어 기능과 가전 대기전력을 자동으로 끊어주는 에코 모드가 강점이며, 내달 15일 온라인으로 먼저 소비자들과 만난다.",
+      "credibility_tier": "Med"
+    },
+    {
+      "review_id": "AL-05",
+      "type": "변경 알림 후보",
+      "article_id": "N11",
+      "competitor_product": "B사 오빗클라우드 AI Pro",
+      "ai_proposed_alert": "월 구독료 30,000원 -> 24,000원 (20% 인하)",
+      "source_excerpt": "[F경제 공식 발표 인용 | 2026-11-14] B사(오빗클라우드)가 내달 출시를 앞둔 '오빗클라우드 AI Pro'의 월 구독료를 당초 발표한 좌석당 30,000원에서 24,000원으로 20% 전격 인하한다고 공식 발표했다.",
+      "credibility_tier": "High"
+    },
+    {
+      "review_id": "AL-06",
+      "type": "변경 알림 후보",
+      "article_id": "N13",
+      "competitor_product": "C사 모션홈 AI 허브 S2",
+      "ai_proposed_alert": "출시 채널 변경: 온·오프라인 동시 12/15 -> 온라인 단독 12/15 선출시, 오프라인 2027-01 순연",
+      "source_excerpt": "[공식 제품 페이지 공지 | 2026-11-16] 기존 '12월 15일 온·오프라인 동시 출시' 계획을 변경해, 2026년 12월 15일에는 공식 온라인몰 단독 선출시만 진행하고 전국 오프라인 매장 입점은 내년 1월(2027-01)로 순연한다.",
+      "credibility_tier": "High"
+    },
+    {
+      "review_id": "RM-01",
+      "type": "루머 보류 항목",
+      "article_id": "N07",
+      "competitor_product": "A사 네오워치3",
+      "ai_proposed_alert": "[루머] 배터리 실사용 시간 72시간 -> 35시간 반토막 추정 및 50만 원대 인상 거론",
+      "source_excerpt": "[익명 IT 블로그 | 2026-11-12] 익명의 테스트 관계자에 따르면... 절반 수준인 35시간 내외로 떨어지는 것으로 추정된다... 확인되지는 않았다.",
+      "credibility_tier": "Low"
+    },
+    {
+      "review_id": "RM-02",
+      "type": "루머 보류 항목",
+      "article_id": "N15",
+      "competitor_product": "C사 모션홈 AI 허브 S2",
+      "ai_proposed_alert": "[루머] 해외 수출용 인증 탈락으로 전체 일정 무기한 중단 전망",
+      "source_excerpt": "[온라인 커뮤니티 루머 | 2026-11-17] 부품 유통업계 한 익명 소식통에 따르면... 무기한 중단될 것이라는 전망이 나오고 있다. 다만 C사 공식 입장은 아직 확인되지 않았다.",
+      "credibility_tier": "Low"
+    }
+  ],
+  "sample_briefing_messages": [
+    {
+      "review_id": "AL-01",
+      "briefing_text": "[경쟁사 동향 알림] A사 - 네오워치3 출시 일정 연기 감지\n- 변경 내용: 2026-12 -> 2027-01 (1개월 연기)\n- 근거 출처: B경제 공식 인터뷰 (2026-11-10, High / N04)\n- 담당자 코멘트(Action): 연말 스마트워치 캠페인 경쟁 완화 예상, 12월 프로모션 강화 검토 제안"
+    }
+  ]
+}

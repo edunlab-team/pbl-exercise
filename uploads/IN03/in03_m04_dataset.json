@@ -1,0 +1,181 @@
+{
+  "project_id": "IN03",
+  "mission_id": "IN03_M04",
+  "mission_title": "출처가 표시된 답변 원문 대조 및 보류 질문 담당자 보완(HITL)",
+  "description": "M03 RAG 챗봇이 생성한 출처 표시 답변 12건을 공고·FAQ 원문과 1:1 대조해 조건 단서 누락(Q04)을 정정하고, 보류된 질문 6건을 채용담당자(HITL) 관점에서 검토해 공식 신규 FAQ 2건(FAQ-21, FAQ-22)을 확정·반영하는 검증 데이터셋",
+  "security_notice": "HITL 검수 과정에서 사내 비공개 면접 평가표나 연봉 테이블은 지식베이스에 편입하지 않으며, 지원자에게 공개 가능한 일반 안내 사항만 공식 FAQ로 승인합니다.",
+  "cited_answers_verification_12": [
+    {
+      "qid": "Q01",
+      "rag_answer_with_citation": "백엔드 개발자 지원 시 포트폴리오는 필수가 아닌 선택 제출 서류이며, 이력서 및 자기소개서가 필수입니다. [DOC-BE-03]",
+      "original_source_id": "DOC-BE-03",
+      "original_source_excerpt": "[2026 하반기 백엔드 개발자 - 제출서류] (필수) 입사지원서(이력서 및 자기소개서, 온라인 양식 작성) / (선택) 개인 GitHub 저장소 링크 또는 백엔드 아키텍처 포트폴리오 PDF",
+      "verification_status": "일치",
+      "correction_note": "출처 ID 및 필수/선택 구분 정확함"
+    },
+    {
+      "qid": "Q02",
+      "rag_answer_with_citation": "네, 학력 및 전공 무관으로 비전공자도 필수 개발 역량을 갖추면 백엔드 직무에 지원할 수 있습니다. [DOC-BE-01]",
+      "original_source_id": "DOC-BE-01",
+      "original_source_excerpt": "(필수) 학력 및 전공 무관(비전공자 지원 가능), Python(FastAPI/Django) 또는 Java(Spring Boot) 기반 웹 백엔드 개발 실무 또는 팀 프로젝트 경험 보유자",
+      "verification_status": "일치",
+      "correction_note": "출처 ID 및 원문 내용 일치"
+    },
+    {
+      "qid": "Q03",
+      "rag_answer_with_citation": "아니요, TypeScript와 Next.js 경험은 백엔드 개발자 공고의 필수 또는 우대 요건에 해당하지 않으며 프론트엔드 개발자 공고의 우대사항입니다. [DOC-BE-02][DOC-FE-02]",
+      "original_source_id": "DOC-BE-02, DOC-FE-02",
+      "original_source_excerpt": "DOC-BE-02: (참고: 본 공고 우대사항에는 TypeScript/Next.js 등 프론트엔드 기술이 포함되지 않음) / DOC-FE-02: (우대) TypeScript 실무/프로젝트 적용 경험, Next.js...",
+      "verification_status": "일치",
+      "correction_note": "직무 구분 정확히 반영됨"
+    },
+    {
+      "qid": "Q04",
+      "rag_answer_with_citation": "토익 성적(850점 이상) 제출은 필수입니다. [DOC-GL-02]",
+      "original_source_id": "DOC-GL-02, FAQ-04",
+      "original_source_excerpt": "유효기간 내 공인 영어 성적(TOEIC 850점 이상 또는 OPIc IH 이상, TOEIC Speaking 150점 이상) 제출은 글로벌 사업개발 직무에 한해 필수이며 국내 직무(백엔드·프론트엔드·데이터·디자이너)는 선택 제출입니다.",
+      "verification_status": "부분오류(수정)",
+      "correction_note": "단서 조항('글로벌 직무 한정 필수') 누락 발견 -> '글로벌 사업개발 직무에 한해 필수(TOEIC 850점 또는 OPIc IH 이상)이며, 국내 직무는 선택 제출입니다. [DOC-GL-02][FAQ-04]'로 정정"
+    },
+    {
+      "qid": "Q05",
+      "rag_answer_with_citation": "프론트엔드 서류 마감은 2026-11-30 18:00이며, 1차 온라인 코딩테스트(12/06 14:00~16:00), 직무·컬처 면접(12/15~12/19) 순으로 진행됩니다. [DOC-FE-04]",
+      "original_source_id": "DOC-FE-04",
+      "original_source_excerpt": "서류 접수: 2026-11-10 ~ 2026-11-30 18:00 마감 / 1차 온라인 코딩테스트: 2026-12-06(일) 14:00~16:00 / 직무·컬처 면접: 2026-12-15 ~ 2026-12-19",
+      "verification_status": "일치",
+      "correction_note": "일시 및 마감 시각 정확함"
+    },
+    {
+      "qid": "Q06",
+      "rag_answer_with_citation": "아니요, Apache Airflow와 Spark 경험은 데이터 엔지니어 공고의 우대사항이며 필수 요건은 아닙니다. [DOC-DE-02]",
+      "original_source_id": "DOC-DE-02",
+      "original_source_excerpt": "(우대) Apache Airflow 워크플로우 스케줄링 경험, Apache Spark 대용량 분산 처리 경험... (필수 요건 아님)",
+      "verification_status": "일치",
+      "correction_note": "필수/우대 구분 일치"
+    },
+    {
+      "qid": "Q07",
+      "rag_answer_with_citation": "아니요, 프로덕트 디자이너(UI/UX) 공고는 코딩테스트를 실시하지 않으며 서류 전형 후 2차 포트폴리오 사전과제와 면접을 진행합니다. [DOC-UX-04]",
+      "original_source_id": "DOC-UX-04",
+      "original_source_excerpt": "2차 포트폴리오 사전과제 전형(서류 합격 발표일로부터 5일 이내 제출, 코딩테스트 미실시) / 실무·임원 면접: 2026-12-17 ~ 2026-12-21",
+      "verification_status": "일치",
+      "correction_note": "원문 내용 일치"
+    },
+    {
+      "qid": "Q08",
+      "rag_answer_with_citation": "네, 2027년 2월 졸업예정자도 지원 가능합니다. 단, 최종 합격 후 2027년 1월 중순 온보딩 및 풀타임 출근이 가능해야 합니다. [FAQ-03]",
+      "original_source_id": "FAQ-03",
+      "original_source_excerpt": "기졸업자 및 2027년 2월 졸업예정자 모두 지원 가능합니다. 단, 최종 합격 후 2027년 1월 중순 예정된 온보딩 및 풀타임 출근 일정에 차질 없이 합류할 수 있어야 합니다.",
+      "verification_status": "일치",
+      "correction_note": "출근 조건 단서까지 정확히 포함됨"
+    },
+    {
+      "qid": "Q09",
+      "rag_answer_with_citation": "아니요, 2026 하반기 신입 공개채용에서는 1인당 1개 직무에만 지원할 수 있어 백엔드와 데이터 엔지니어 중복 지원은 불가능합니다. [FAQ-01]",
+      "original_source_id": "FAQ-01",
+      "original_source_excerpt": "2026 하반기 신입 공개채용에서는 1인당 1개 직무에만 지원할 수 있으며, 복수 직무 중복 지원 시 최초 접수된 지원서만 유효 처리됩니다.",
+      "verification_status": "일치",
+      "correction_note": "원문과 일치"
+    },
+    {
+      "qid": "Q10",
+      "rag_answer_with_citation": "프론트엔드 포트폴리오는 선택 제출 서류이며 [DOC-FE-03], 50MB 이하 단일 PDF 파일 또는 접근 권한이 열린 노션·GitHub·웹 URL로 제출할 수 있습니다. [FAQ-05]",
+      "original_source_id": "DOC-FE-03, FAQ-05",
+      "original_source_excerpt": "DOC-FE-03: (선택) 웹 서비스 배포 URL 또는 UI 포트폴리오 / FAQ-05: 50MB 이하의 단일 PDF... 노션·GitHub·웹 URL 제출도 동일하게 인정",
+      "verification_status": "일치",
+      "correction_note": "복수 출처 정확함"
+    },
+    {
+      "qid": "Q11",
+      "rag_answer_with_citation": "아니요, 불가능합니다. 백엔드 서류 접수 마감은 2026-11-30 18:00이며 [DOC-BE-04], 마감 시각 이후에는 수정 및 재제출이 불가합니다. [FAQ-07]",
+      "original_source_id": "DOC-BE-04, FAQ-07",
+      "original_source_excerpt": "DOC-BE-04: 2026-11-30 18:00 마감 / FAQ-07: 마감 시각 이후에는 시스템이 자동 마감되어 수정 및 추가 제출이 불가합니다.",
+      "verification_status": "일치",
+      "correction_note": "복수 문서 결합 답변 정확함"
+    },
+    {
+      "qid": "Q12",
+      "rag_answer_with_citation": "디자이너 사전과제는 서류 합격 발표일로부터 5일 이내(18:00까지) 제출해야 하며 [DOC-UX-04][FAQ-06], 최종 합격 후 근무지는 경기도 성남시 분당구 판교테크노밸리 본사입니다. [FAQ-19]",
+      "original_source_id": "DOC-UX-04, FAQ-06, FAQ-19",
+      "original_source_excerpt": "FAQ-06: 발표일로부터 5일 이내(마감일 18:00까지) 제출 / FAQ-19: 경기도 성남시 분당구 판교테크노밸리 네오테크랩스 본사",
+      "verification_status": "일치",
+      "correction_note": "3개 청크 통합 출처 일치"
+    }
+  ],
+  "hitl_abstention_queue_6": [
+    {
+      "qid": "Q13",
+      "question": "신입 백엔드 개발자의 정확한 계약 초봉과 인센티브는 얼마인가요?",
+      "hitl_decision": "비공개 유지(반려)",
+      "rationale": "신입 계약 연봉 및 성과급은 최종 합격 후 개별 처우 협의 시 안내되는 사안이므로 공개 FAQ에 등록하지 않고 보류 안내 유지",
+      "new_faq_id": null,
+      "official_action": "표준 보류 응답 유지 ('채용담당자 개별 안내 사항')"
+    },
+    {
+      "qid": "Q14",
+      "question": "서류 전형 합격 커트라인 학점이 3.5 이상인가요?",
+      "hitl_decision": "비공개 유지(반려)",
+      "rationale": "서류 심사 내부 커트라인 및 평가 기준은 대외비로 공개하지 않으며(전 직무 학력/학점 제한 미설정), 추측 답변 방지를 위해 보류 유지",
+      "new_faq_id": null,
+      "official_action": "표준 보류 응답 유지"
+    },
+    {
+      "qid": "Q15",
+      "question": "온라인 코딩테스트에서 Python, Java 외에 C++이나 JavaScript도 사용할 수 있나요?",
+      "hitl_decision": "FAQ 신규 등록(승인)",
+      "rationale": "모든 개발 직군 지원자가 가장 자주 문의하는 공개 가능한 전형 환경 안내이므로 공식 FAQ로 확정해 문의 부담 감소",
+      "new_faq_id": "FAQ-21",
+      "official_new_faq_chunk": "[FAQ-21] 온라인 코딩테스트 사용 가능 프로그래밍 언어는 무엇인가요? -> 백엔드·데이터 직무 코딩테스트는 Python, Java, C++, JavaScript(Node.js) 중 선택 응시 가능하며, 프론트엔드 직무는 JavaScript(TypeScript 포함)로 응시합니다."
+    },
+    {
+      "qid": "Q16",
+      "question": "본사 대면 면접을 볼 때 정장을 꼭 입고 가야 하나요?",
+      "hitl_decision": "FAQ 신규 등록(승인)",
+      "rationale": "불필요한 정장 구매 부담을 줄이고 지원자 혼선을 예방하기 위해 공식 FAQ로 신규 공개 승인",
+      "new_faq_id": "FAQ-22",
+      "official_new_faq_chunk": "[FAQ-22] 본사 대면 면접 시 복장 규정이 있나요? -> 별도의 정장 착용 의무는 없으며, 단정하고 편한 자율 복장(비즈니스 캐주얼 포함)으로 참석하시면 됩니다."
+    },
+    {
+      "qid": "Q17",
+      "question": "타사 인턴 8개월 경력을 신입 채용 시 100% 정규직 경력으로 환산해 주나요?",
+      "hitl_decision": "비공개 유지(반려)",
+      "rationale": "개인별 직무 연관성·계약 형태에 따라 인사팀이 개별 검토해야 하는 예외 산정 사안이므로 채용담당자 개별 확인 안내 유지",
+      "new_faq_id": null,
+      "official_action": "표준 보류 응답 유지 (recruit@example.com 개별 확인 안내)"
+    },
+    {
+      "qid": "Q18",
+      "question": "직무 면접 평가표의 기술 역량 vs 협업 태도 배점 비율을 알려주세요.",
+      "hitl_decision": "비공개 유지(반려)",
+      "rationale": "사내 면접 평가표 세부 배점은 공정한 평가를 위해 대외비로 유지해야 하므로 절대 비공개 보류 유지",
+      "new_faq_id": null,
+      "official_action": "표준 보류 응답 유지"
+    }
+  ],
+  "regression_test_after_faq_update": [
+    {
+      "qid": "Q15",
+      "before_update": "답변보류 (근거 미기재)",
+      "after_update": "근거답변: 백엔드·데이터 직무 코딩테스트는 Python, Java, C++, JavaScript(Node.js) 중 선택 응시 가능하며, 프론트엔드 직무는 JavaScript(TypeScript 포함)로 응시합니다. [FAQ-21]",
+      "status": "PASS"
+    },
+    {
+      "qid": "Q16",
+      "before_update": "답변보류 (근거 미기재)",
+      "after_update": "근거답변: 별도의 정장 착용 의무는 없으며, 단정하고 편한 자율 복장(비즈니스 캐주얼 포함)으로 참석하시면 됩니다. [FAQ-22]",
+      "status": "PASS"
+    },
+    {
+      "qid": "Q13",
+      "before_update": "답변보류",
+      "after_update": "답변보류 유지 (안전장치 정상 작동 확인)",
+      "status": "PASS"
+    },
+    {
+      "qid": "Q14",
+      "before_update": "답변보류",
+      "after_update": "답변보류 유지 (안전장치 정상 작동 확인)",
+      "status": "PASS"
+    }
+  ]
+}

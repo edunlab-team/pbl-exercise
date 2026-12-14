@@ -14,5 +14,56 @@
     "환경(Environment)",
     "숙련/인적(Man)"
   ],
-  "fact_check_excerpts": 7
+  "fact_check_excerpts": [
+    {
+      "id": "F1",
+      "source_role": "동문 경계조",
+      "statement": "드론을 발견하자마자 10초 이내에 통제실로 즉시 보고했습니다.",
+      "log_record": "최초 탐지 10:02:15 / 무전 최초 송신 10:03:30 (75초 지연)",
+      "discrepancy_point": "진술(10초 내 보고)과 타임로그(75초 지연) 간 65초 불일치"
+    },
+    {
+      "id": "F2",
+      "source_role": "방호통제실 상황병",
+      "statement": "경보 발령 후 3개 부서에 빠짐없이 복창을 확인했습니다.",
+      "log_record": "대응조·경계조 복창 기록 존재 / 시설관리반 복창 기록 누락",
+      "discrepancy_point": "시설관리반 수신 복창 누락으로 대피 유도 40초 지연"
+    },
+    {
+      "id": "F3",
+      "source_role": "대응조장",
+      "statement": "재밍건 지향 전 통제실의 사전 승인을 명확히 받고 이동했습니다.",
+      "log_record": "출동 시각 10:04:10 / 통제실 승인 기록 10:04:35 (사후 승인)",
+      "discrepancy_point": "승인 전 선행 동작 발생(HITL 승인선 절차 위반)"
+    },
+    {
+      "id": "F4",
+      "source_role": "시설관리반장",
+      "statement": "탄약고 방향 경보 발령 당시 야외 작업 인원은 전원 대피 완료했습니다.",
+      "log_record": "평가관 현장 체크표: 남측 창고 인근 2명 경보 후 90초간 미대피",
+      "discrepancy_point": "전원 대피 진술과 현장 미대피 인원(2명) 관찰 기록 불일치"
+    },
+    {
+      "id": "F5",
+      "source_role": "방호통제관",
+      "statement": "비정상 사건(조류 오경보 MSEL-03)을 4대 교차 확인으로 즉시 걸러냈습니다.",
+      "log_record": "MSEL-03 오경보에 대해 경계→경보 등급 상향 발령 후 55초 뒤 취소",
+      "discrepancy_point": "교차 확인 전 경보 오발령 발생 사실이 진술에서 누락"
+    },
+    {
+      "id": "F6",
+      "source_role": "EOD 연락담당",
+      "statement": "잔해물 인계 시 SBAR 필수 10항목을 모두 전달했습니다.",
+      "log_record": "인계 관찰 기록지: 풍향·접근자 이력 2개 항목 누락(8/10 전달)",
+      "discrepancy_point": "10항목 완수 진술과 실제 2개 항목 누락 기록 불일치"
+    },
+    {
+      "id": "F7",
+      "source_role": "예비 지휘자",
+      "statement": "주무전망 두절 직후 30초 만에 예비 채널로 전환해 지휘를 이어받았습니다.",
+      "log_record": "통신 두절 T+05:00 / 예비 채널 최초 교신 T+06:25 (85초 소요)",
+      "discrepancy_point": "전환 시간 진술(30초)과 실제 예비망 개통(85초) 간 55초 차이"
+    }
+  ],
+  "fact_check_excerpt_count": 7
 }

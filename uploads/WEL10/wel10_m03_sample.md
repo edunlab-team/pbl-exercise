@@ -8,7 +8,7 @@
 
 ### 2. 가상 데이터셋 안내
 - 파일명: `wel10_m03_dataset.json`
-- `unit_rosters`: 부대 유형별(Unit A/B/C) 7일간 편성표 및 기대 취약점
+- `unit_rosters` (Unit_A/B/C `shift_patterns_7days`): 부대 유형별(Unit A/B/C) 7일간 편성표 및 기대 취약점
 - `msel_template`: MSEL 주입 사건 템플릿 및 돌발 상황 목록
 
 ### 3. 세부 단계별 수행 가이드

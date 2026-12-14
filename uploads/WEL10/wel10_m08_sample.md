@@ -8,8 +8,8 @@
 
 ### 2. 가상 데이터셋 안내
 - 파일명: `wel10_m08_dataset.json`
-- `soldier_opinions`: 장병 가상 익명 의견 카드 6건
-- `aar_matrix`: 5대 원인 분석 및 SOP 수정안 3단 비교 양식
+- `anonymous_feedback_cards`: 장병 가상 익명 의견 카드 6건
+- `categories` (5대 요인): 5대 원인 분석 및 SOP 수정안 3단 비교 양식
 
 ### 3. 세부 단계별 수행 가이드
 1. **AAR 4단계 준비**: 진행자와 기록자를 정하고 비난 배제 그라운드 룰을 선포합니다.

@@ -3,7 +3,7 @@
 
 ### 1. 미션 목표
 - **과업 개요**: 내용 무결성·계정 평판·독립 교차검증 등 5대 요소를 가중 합산하여 A~E 신뢰도 등급을 부여하고, 실제 현장 제보가 가짜로 오분류되는 오경보(FAR)를 방지하는 지수 산출 엔진을 개발합니다.
-- **개발 환경**: Python 3.9+ 및 Google Colab 환경 (`ISR02_student.ipynb`, `ISR02_solution.ipynb`)
+- **개발 환경**: Python 3.9+ 및 Google Colab 환경 ([학습자용] `isr02_m05_student.ipynb` 또는 통합본 `ISR02_student.ipynb` / ※ 정답·해설 `*_solution.ipynb`는 교관·평가관 전용 비공개)
 - **최종 산출물**: `src/verification/isr02_confidence_engine.py (필수)`
 
 > **💡 [산출물 저장 안내]**: `deliverables`에 명시된 파일(`src/`, `docs/` 등)은 주피터 노트북 코드 셀 맨 첫 줄에 `%%writefile 경로` 매직 커맨드를 선언하여 자동 추출·생성할 수 있습니다. (별도 파일 저장 없이 노트북 셀 내에서 실행하더라도 미션 10에서 유기적으로 통합되면 통과로 인정됩니다.)
@@ -21,3 +21,9 @@
 ### 4. 핵심 검증 지표 (PASS 판정 기준)
 > **핵심 판정 기준**: 오경보율(FAR) 40% 이상 감축, 신뢰도 스코어 산출 일관성 90% 이상
 - 정량적 수치가 기준치에 도달하고 단위/통합 테스트가 에러 없이 100% 통과해야 합니다.
+
+### 5. 핵심 [TODO] 구현 · 미션 연계 · 플랫폼 제출 경로
+- **직접 구현 필수 함수 (`[TODO]`)**: `components(posts, acc, F, cid, manip_model, acc_model), grade(score)` *(미구현 상태로 실행 시 `NotImplementedError` 발생)*
+- **미션 간 아티팩트 연계**: 실행 완료 시 `outputs/isr02_m05_artifact.json`이 자동 저장되어 후속 미션에서 자동 로드됩니다.
+- **AI 프롬프트·HITL 검증 기록**: 노트북의 `AI_PROMPT_LOG_M05` 셀에 1차 프롬프트 → 오류 식별 → 2차 개선 → 전후 비교 → HITL 검토 근거를 입력해 `outputs/isr02_m05_prompt_log.json`을 생성합니다.
+- **플랫폼 제출 방법**: 노트북 마지막 **[산출물 패키지 생성 및 플랫폼 제출 안내]** 셀 실행 후 생성된 `outputs/ISR02_M05_submission.zip`과 실행 완료된 `isr02_m05_student.ipynb`를 교육 플랫폼 **[ISR02 → 미션 05 과제 제출함]**에 업로드합니다.

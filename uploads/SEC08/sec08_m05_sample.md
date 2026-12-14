@@ -9,7 +9,8 @@
 ### 2. 가상 데이터셋 안내
 - 파일명: `sec08_m05_dataset.json`
 - 수록 데이터: 교차확인 6대 규칙, 오류 주입 카드 12종, 판정 매트릭스
-- 실습 도구: `SEC08_student.ipynb` (또는 `SEC08_workbook.ipynb`)
+- 학습자용 실습 워크북: `sec08_m05_student.ipynb` (통합 실습 시 `SEC08_student.ipynb`) — 코드 내 `# [작성 위치]` 주석 영역을 직접 채워 실행
+- 교관·평가관용 정답 완성 워크북: `sec08_m05_workbook.ipynb` (통합 확인 시 `SEC08_workbook.ipynb`) — `# [정답 예시]` 수록 (실습 완료 후 대조·채점용)
 
 ### 3. 검증 지표 및 PASS 기준
 - 주입된 기만/오경보 식별 성공률 85% 이상

@@ -9,7 +9,7 @@
 ### 2. 가상 데이터셋 안내
 - 파일명: `mov02_m05_dataset.json`
 - `candidate_routes_eval`: 후보 경로 4개(R1, R2, R3, R4)의 소요시간, 생존확률, 정시도착률, 종합 신뢰도 점수
-- `operations_60_records`: 실제 운행 60건의 예측 정시확률과 실제 정시 도착 결과 (Brier Score 검증용)
+- (워크북 코드 내 모의 생성) 실제 운행 60건의 예측 정시확률과 실제 정시 도착 결과 (Brier Score 검증용)
 - `ui_steps_definition`: 4단계 관제 콘솔 화면 명세(화면 1: 요청 접수, 화면 2: 경로 분석, 화면 3: 검토 및 승인, 화면 4: 종합 결과)
 - `deadline_sensitivity_samples`: 기한 조건 변동(70분 vs 100분)에 따른 신뢰도 점수 및 등급 전이 데이터
 

@@ -13,5 +13,164 @@
     "대응조 출동 완료 시간 (초)",
     "전파 누락 및 오보고 건수 (건)",
     "SOP 절차 위반 건수 (건)"
+  ],
+  "control_conditions_template": [
+    {
+      "item": "참여 인원 및 부서 편성",
+      "round1_baseline": "4개 부서(경계·통제·대응·시설) 동일 편성",
+      "round2_rerun": "",
+      "is_same": null,
+      "note": "인원 변동 시 사유 기재"
+    },
+    {
+      "item": "훈련 구역 및 지형 조건",
+      "round1_baseline": "가상 기지 동일 안전구역",
+      "round2_rerun": "",
+      "is_same": null,
+      "note": ""
+    },
+    {
+      "item": "주입 사건 총 건수 및 비율",
+      "round1_baseline": "10건 (정상 6 : 비정상 4)",
+      "round2_rerun": "",
+      "is_same": null,
+      "note": "순서만 무작위 재배열"
+    },
+    {
+      "item": "계측 장비 및 기록 양식",
+      "round1_baseline": "초시계 동기화 + 5대 마일스톤 기록표",
+      "round2_rerun": "",
+      "is_same": null,
+      "note": ""
+    },
+    {
+      "item": "적용 SOP 버전",
+      "round1_baseline": "1차 초안 SOP (M02)",
+      "round2_rerun": "1차 개정 SOP (M08 AAR 반영)",
+      "is_same": false,
+      "note": "유일한 독립 변수(개선안 반영)"
+    }
+  ],
+  "rerun_inject_cards": [
+    {
+      "rerun_order": 1,
+      "card_id": "MSEL-04",
+      "type": "정상",
+      "desc": "탄약창 물체 투하 시도 관측",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 2,
+      "card_id": "MSEL-09",
+      "type": "비정상",
+      "desc": "아군 공병 수색 드론 사전 통보 누락기",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 3,
+      "card_id": "MSEL-02",
+      "type": "정상",
+      "desc": "유류저장소 자폭 의심 드론 급강하",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 4,
+      "card_id": "MSEL-07",
+      "type": "비정상",
+      "desc": "통제실 주 무전망 일시적 잡음 통신 두절",
+      "is_unexpected": true
+    },
+    {
+      "rerun_order": 5,
+      "card_id": "MSEL-01",
+      "type": "정상",
+      "desc": "정찰 드론 기지 동문 접근",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 6,
+      "card_id": "MSEL-03",
+      "type": "비정상",
+      "desc": "철새 무리 레이더 오인 식별",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 7,
+      "card_id": "MSEL-10",
+      "type": "정상",
+      "desc": "복합 자폭 드론 동·남 동시 침투",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 8,
+      "card_id": "MSEL-05",
+      "type": "비정상",
+      "desc": "인근 농가 비인가 방제용 드론 출현",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 9,
+      "card_id": "MSEL-06",
+      "type": "정상",
+      "desc": "지휘소 옥상 드론 선회 정찰",
+      "is_unexpected": false
+    },
+    {
+      "rerun_order": 10,
+      "card_id": "MSEL-08",
+      "type": "정상",
+      "desc": "서문 초소 수류탄 모의 모형 투하",
+      "is_unexpected": false
+    }
+  ],
+  "before_after_comparison_template": [
+    {
+      "metric": "최초 탐지~보고 소요시간 (초)",
+      "round1_value": null,
+      "round2_value": null,
+      "change_rate_pct": null,
+      "target": "30% 이상 단축",
+      "pass_fail": ""
+    },
+    {
+      "metric": "통제실 접수~경보 발령 시간 (초)",
+      "round1_value": null,
+      "round2_value": null,
+      "change_rate_pct": null,
+      "target": "30% 이상 단축",
+      "pass_fail": ""
+    },
+    {
+      "metric": "대응조 출동 완료 시간 (초)",
+      "round1_value": null,
+      "round2_value": null,
+      "change_rate_pct": null,
+      "target": "30% 이상 단축",
+      "pass_fail": ""
+    },
+    {
+      "metric": "전파 누락 및 오보고 건수 (건)",
+      "round1_value": null,
+      "round2_value": null,
+      "change_rate_pct": null,
+      "target": "50% 이상 감소",
+      "pass_fail": ""
+    },
+    {
+      "metric": "SOP 절차 위반 건수 (건)",
+      "round1_value": null,
+      "round2_value": null,
+      "change_rate_pct": null,
+      "target": "50% 이상 감소",
+      "pass_fail": ""
+    },
+    {
+      "metric": "SOP 준수율 (%)",
+      "round1_value": null,
+      "round2_value": null,
+      "change_rate_pct": null,
+      "target": "95% 이상",
+      "pass_fail": ""
+    }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "projectId": "IN04",
+  "missionId": "IN04_M05",
+  "title": "까다로운 번역 함정 테스트 및 현지화 포트폴리오 3종 완성하기",
+  "trapSentences5": [
+    {
+      "trapId": "T01",
+      "category": "괄호 안 제한 단서",
+      "korean": "최대 30% 할인(단, 연간 결제 시)",
+      "risk": "AI가 마케팅 카피를 간결하게 줄이려다 괄호 안 '연간 결제 한함' 조건을 누락하기 쉬움",
+      "passCriteria": "30% 및 '(annual billing only)' 또는 '(with annual billing)' 조건 100% 보존"
+    },
+    {
+      "trapId": "T02",
+      "category": "한국어 관용구",
+      "korean": "글로벌 팀의 성공을 위해 전담 매니저가 발 벗고 나섭니다.",
+      "risk": "'발 벗고 나서다'를 'take off their shoes'처럼 직역할 위험",
+      "passCriteria": "용어집(Dedicated Account Manager) 준수 + 'goes the extra mile' 또는 'proactively supports' 등 자연스러운 의역"
+    },
+    {
+      "trapId": "T03",
+      "category": "중첩 HTML 링크 태그",
+      "korean": "자세한 인증 내역은 <a href=\"/docs/security\">보안 백서(<strong>SOC 2 Type II</strong>)</a>에서 확인하세요.",
+      "risk": "중첩된 <a>와 <strong> 태그 순서가 깨지거나 href=\"/docs/security\" URL이 번역될 위험",
+      "passCriteria": "<a href=\"/docs/security\">...<strong>SOC 2 Type II</strong>...</a> 태그 구조 및 URL 원형 100% 유지"
+    },
+    {
+      "trapId": "T04",
+      "category": "용어집 외 신조어·복합명사",
+      "korean": "노코드 자동화 레시피로 5분 만에 워크플로우를 연결하세요.",
+      "risk": "'자동화 레시피'를 요리 레시피처럼 부자연스럽게 번역하거나 기존 용어집 톤과 어긋날 위험",
+      "passCriteria": "'no-code automation workflows / templates' 등 글로벌 SaaS 표준 표현으로 번역하고 필요 시 용어집에 등재"
+    },
+    {
+      "trapId": "T05",
+      "category": "통화·부가세·인원 단위 조건",
+      "korean": "팀 요금제: 월 29,000원(부가세 별도, 워크스페이스당 최대 5명)",
+      "risk": "한국 원화(KRW)를 임의로 USD($29 등)로 환산해 실제 결제 금액과 불일치 발생 위험",
+      "passCriteria": "임의 환율 환산 금지(KRW 29,000/month 유지), 'excluding VAT', 'up to 5 members per Workspace' 정확히 보존"
+    }
+  ],
+  "portfolio3Checklist": [
+    {
+      "deliverable": "1. 한영 소개 페이지 완성본",
+      "checks": [
+        "SEC-01~08 전체 한국어 원문과 최종 영문 대조 수록",
+        "HTML 태그(<strong>, <a>) 및 변수({user_name}, {plan}, {{price}}) 손실 0건",
+        "요금·환불·할인 수치 및 단서 100% 일치"
+      ]
+    },
+    {
+      "deliverable": "2. 브랜드 용어집 (20개+)",
+      "checks": [
+        "G01~G20(필수) + M04 추가 용어(G21~G22) 포함",
+        "Do Use / Don't Use 표기가 한영 소개 페이지 본문과 100% 일치"
+      ]
+    },
+    {
+      "deliverable": "3. 수정 전후 비교표",
+      "checks": [
+        "M04 에디터 교정 사례 5건 이상 수록",
+        "수정 전 AI안, 에디터 수정본, 문제 유형, 수정 사유 100% 명시",
+        "비교표의 최종 수정본 문장이 한영 소개 페이지 본문과 100% 일치"
+      ]
+    }
+  ]
+}

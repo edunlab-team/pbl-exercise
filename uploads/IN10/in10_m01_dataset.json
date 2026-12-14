@@ -1,0 +1,52 @@
+{
+  "project_id": "IN10",
+  "mission_id": "IN10_M01",
+  "mission_title": "분석 대상 공고 선정, 중복 제거 및 기술명 통일 기준 정하기",
+  "description": "관심 직무(데이터 분석가) 가상 공개 채용공고 23건(R01~R23)에서 재게재 중복 공고 3건(R14, R19, R22)을 찾아 제거해 '분석에 사용한 공고 목록 20건'을 확정하고, 한영 기술명 동의어 통일 사전과 본인 보유 역량(0~2점) 진단표를 작성하기 위한 교육용 데이터셋",
+  "security_notice": "본 데이터셋의 모든 기업명과 채용공고는 교육용 가상 데이터입니다. 실제 지원자의 실명, 연락처, 출신학교, 성적, 비공개 이력서 세부 내역은 외부 AI에 절대 입력하지 않습니다.",
+  "persona_profile": {
+    "name": "서지민(가상 페르소나)",
+    "role": "취업 준비 대학교 3학년 (관심 직무: 데이터 분석가 / AI 서비스 기획자)",
+    "weekly_available_hours": 8,
+    "self_assessment_scale": {
+      "0": "미보유 (학습·실습 경험 없음)",
+      "1": "기초 (수업·튜토리얼 수준 경험)",
+      "2": "실무활용 (프로젝트·과제에 직접 적용 가능)"
+    }
+  },
+  "raw_job_postings": [
+    { "id": "R01", "company_type": "커머스 중견", "job_title": "주니어 데이터 분석가", "experience": "신입/1~3년", "source": "사람인", "required_skills": ["SQL", "Python", "GA4"], "preferred_skills": ["Tableau"], "required_experience": ["A/B 테스트 경험", "대시보드 구축", "현업 협업 리포트"] },
+    { "id": "R02", "company_type": "핀테크 스타트업", "job_title": "데이터 분석가", "experience": "신입~2년", "source": "원티드", "required_skills": ["MySQL 쿼리 작성", "파이썬", "Excel"], "preferred_skills": ["Looker Studio"], "required_experience": ["지표 분석 경험", "현업 협업 리포트"] },
+    { "id": "R03", "company_type": "콘텐츠 플랫폼", "job_title": "프로덕트 데이터 분석가", "experience": "1~3년", "source": "원티드", "required_skills": ["SQL", "Python", "Tableau"], "preferred_skills": ["A/B 테스트 툴"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"] },
+    { "id": "R04", "company_type": "리테일 대기업", "job_title": "마케팅 데이터 분석가", "experience": "신입", "source": "잡코리아", "required_skills": ["SQL", "스프레드시트", "GA4"], "preferred_skills": ["Power BI", "Python"], "required_experience": ["대시보드 구축", "현업 협업 리포트"] },
+    { "id": "R05", "company_type": "모빌리티 플랫폼", "job_title": "그로스 데이터 분석가", "experience": "신입~3년", "source": "원티드", "required_skills": ["PostgreSQL", "python3", "대시보드 시각화"], "preferred_skills": ["생성형 AI"], "required_experience": ["A/B 테스트 경험", "지표 정의 프로젝트"] },
+    { "id": "R06", "company_type": "에듀테크 스타트업", "job_title": "서비스 데이터 분석가", "experience": "신입/1년", "source": "로켓펀치", "required_skills": ["SQL", "파이썬"], "preferred_skills": ["Tableau", "LLM"], "required_experience": ["A/B 테스트 경험", "현업 협업 리포트"] },
+    { "id": "R07", "company_type": "배달·물류 중견", "job_title": "비즈니스 데이터 분석가", "experience": "1~3년", "source": "사람인", "required_skills": ["SQL 능숙", "Python", "Excel"], "preferred_skills": ["Power BI"], "required_experience": ["대시보드 구축", "현업 협업 리포트"] },
+    { "id": "R08", "company_type": "SaaS 스타트업", "job_title": "데이터 애널리스트", "experience": "신입~2년", "source": "원티드", "required_skills": ["SQL", "Python", "Tableau"], "preferred_skills": ["GPT API"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"] },
+    { "id": "R09", "company_type": "게임사 중견", "job_title": "게임 데이터 분석가", "experience": "신입", "source": "잡코리아", "required_skills": ["SQL", "Python"], "preferred_skills": ["PyTorch", "Spark"], "required_experience": ["지표 분석 경험", "대시보드 구축"] },
+    { "id": "R10", "company_type": "헬스케어 스타트업", "job_title": "데이터 분석가(주니어)", "experience": "신입~3년", "source": "로켓펀치", "required_skills": ["SQL", "Excel"], "preferred_skills": ["파이썬", "Looker Studio"], "required_experience": ["현업 협업 리포트"] },
+    { "id": "R11", "company_type": "패션 커머스", "job_title": "CRM 데이터 분석가", "experience": "1~3년", "source": "원티드", "required_skills": ["SQL", "Excel", "GA4"], "preferred_skills": ["Tableau"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"] },
+    { "id": "R12", "company_type": "금융 계열사", "job_title": "디지털 데이터 분석가", "experience": "신입", "source": "잡코리아", "required_skills": ["SQL", "Python", "Excel"], "preferred_skills": ["Power BI"], "required_experience": ["현업 협업 리포트"] },
+    { "id": "R13", "company_type": "푸드테크 스타트업", "job_title": "그로스 분석가", "experience": "신입~2년", "source": "원티드", "required_skills": ["쿼리 작성", "Python", "Looker Studio"], "preferred_skills": ["프롬프트 엔지니어링"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"] },
+    { "id": "R14", "company_type": "모빌리티 플랫폼", "job_title": "그로스 데이터 분석가(재게재)", "experience": "신입~3년", "source": "사람인", "required_skills": ["PostgreSQL", "python3", "대시보드 시각화"], "preferred_skills": ["생성형 AI"], "required_experience": ["A/B 테스트 경험", "지표 정의 프로젝트"], "note": "R05와 기업·직무·주요 업무 동일(중복 공고)" },
+    { "id": "R15", "company_type": "미디어 대기업", "job_title": "시청 데이터 분석가", "experience": "신입~3년", "source": "잡코리아", "required_skills": ["SQL", "Tableau", "Excel"], "preferred_skills": ["Python"], "required_experience": ["대시보드 구축", "현업 협업 리포트"] },
+    { "id": "R16", "company_type": "뷰티 커머스", "job_title": "이커머스 데이터 분석가", "experience": "신입/1~2년", "source": "원티드", "required_skills": ["MySQL", "파이썬", "GA4"], "preferred_skills": ["Tableau"], "required_experience": ["A/B 테스트 경험"] },
+    { "id": "R17", "company_type": "여행 플랫폼", "job_title": "서비스 데이터 분석가", "experience": "1~3년", "source": "원티드", "required_skills": ["SQL", "Python"], "preferred_skills": ["Power BI", "PyTorch"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"] },
+    { "id": "R18", "company_type": "클라우드 B2B", "job_title": "비즈니스 인텔리전스 분석가", "experience": "신입~2년", "source": "사람인", "required_skills": ["SQL", "Tableau", "스프레드시트"], "preferred_skills": ["JavaScript"], "required_experience": ["대시보드 구축", "현업 협업 리포트"] },
+    { "id": "R19", "company_type": "SaaS 스타트업", "job_title": "데이터 애널리스트(재게재)", "experience": "신입~2년", "source": "잡코리아", "required_skills": ["SQL", "Python", "Tableau"], "preferred_skills": ["GPT API"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"], "note": "R08과 기업·직무·주요 업무 동일(중복 공고)" },
+    { "id": "R20", "company_type": "AI 솔루션 기업", "job_title": "데이터 분석 리드(참고: 시니어)", "experience": "5년 이상", "source": "원티드", "required_skills": ["Python", "Spark", "대시보드 시각화"], "preferred_skills": ["SQL", "LLM"], "required_experience": ["A/B 테스트 경험"], "note": "경력 5년 이상 시니어 공고(신입 필터링 점검 대상)" },
+    { "id": "R21", "company_type": "구독 플랫폼", "job_title": "리텐션 데이터 분석가", "experience": "신입~3년", "source": "원티드", "required_skills": ["Python", "Excel"], "preferred_skills": ["SQL"], "required_experience": ["지표 분석 경험", "현업 협업 리포트"] },
+    { "id": "R22", "company_type": "패션 커머스", "job_title": "CRM 데이터 분석가(재게재)", "experience": "1~3년", "source": "사람인", "required_skills": ["SQL", "Excel", "GA4"], "preferred_skills": ["Tableau"], "required_experience": ["A/B 테스트 경험", "대시보드 구축"], "note": "R11과 기업·직무·주요 업무 동일(중복 공고)" },
+    { "id": "R23", "company_type": "커머스 스타트업", "job_title": "주니어 BI 분석가", "experience": "신입", "source": "로켓펀치", "required_skills": ["Python", "Excel", "Looker Studio"], "preferred_skills": ["SQL"], "required_experience": ["A/B 테스트 경험"] }
+  ],
+  "synonym_dictionary_seed": {
+    "SQL": ["SQL", "MySQL", "MySQL 쿼리 작성", "PostgreSQL", "쿼리 작성", "SQL 능숙"],
+    "Python": ["Python", "파이썬", "python3"],
+    "BI 시각화": ["Tableau", "Power BI", "Looker Studio", "대시보드 시각화"],
+    "Excel/스프레드시트": ["Excel", "스프레드시트"],
+    "GA4": ["GA4"],
+    "LLM/생성형AI": ["생성형 AI", "LLM", "프롬프트 엔지니어링", "GPT API"],
+    "딥러닝/빅데이터(PyTorch/Spark)": ["PyTorch", "Spark"],
+    "A/B 테스트·지표 경험": ["A/B 테스트 경험", "지표 분석 경험", "지표 정의 프로젝트"]
+  }
+}

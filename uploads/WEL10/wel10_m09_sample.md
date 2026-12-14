@@ -9,7 +9,7 @@
 ### 2. 가상 데이터셋 안내
 - 파일명: `wel10_m09_dataset.json`
 - `baseline_m04_results`: 미션 4 및 미션 6의 1차 실측 기준선 지표
-- `rerun_template`: 동일 조건 2차 시뮬레이션 기록지 및 전후 성과 비교표
+- `rerun_control_conditions` & `target_improvement` & `scalability_test_case`: 동일 조건 2차 시뮬레이션 기록지 및 전후 성과 비교표
 
 ### 3. 세부 단계별 수행 가이드
 1. **동일 조건 통제**: 1차 훈련과 동일한 8인 7일 인력 및 난이도 유지표를 확인합니다.

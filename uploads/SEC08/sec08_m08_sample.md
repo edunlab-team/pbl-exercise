@@ -9,7 +9,8 @@
 ### 2. 가상 데이터셋 안내
 - 파일명: `sec08_m08_dataset.json`
 - 수록 데이터: AAR 4단계 프레임워크, 팩트체크 발췌문 7종, 4개 축 원인 매트릭스
-- 실습 도구: `SEC08_student.ipynb` (또는 `SEC08_workbook.ipynb`)
+- 학습자용 실습 워크북: `sec08_m08_student.ipynb` (통합 실습 시 `SEC08_student.ipynb`) — 코드 내 `# [작성 위치]` 주석 영역을 직접 채워 실행
+- 교관·평가관용 정답 완성 워크북: `sec08_m08_workbook.ipynb` (통합 확인 시 `SEC08_workbook.ipynb`) — `# [정답 예시]` 수록 (실습 완료 후 대조·채점용)
 
 ### 3. 검증 지표 및 PASS 기준
 - 실행 가능한 개선점 5건 이상 도출

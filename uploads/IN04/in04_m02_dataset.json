@@ -1,0 +1,180 @@
+{
+  "projectId": "IN04",
+  "missionId": "IN04_M02",
+  "title": "일반 AI 번역(Baseline) 실행하고 직역·의미 누락 찾기",
+  "baselinePrompt": "아래 한국어 제품 소개 페이지 내용을 자연스러운 영어로 번역해줘.",
+  "baselineResultsWithIntentionalFlaws": [
+    {
+      "sectionId": "SEC-01",
+      "korean": "일 잘하는 팀의 비밀, <strong>FlowSync AI 워크스페이스</strong>. AI 비서가 반복 업무 시간을 아껴주는 데 도움을 줄 수 있습니다. 지금 무료로 시작해보기",
+      "baselineEn": "The secret of a team that works well, FlowSync AI Space. An AI Secretary can help you to save your repetitive work time. Let's start for free right now!",
+      "flaws": [
+        {
+          "type": "직역·톤이탈",
+          "detail": "'일 잘하는 팀의 비밀'을 'The secret of a team that works well'로 장황하게 직역, '도움을 줄 수 있습니다'를 'can help you to'로 수동·우회 번역",
+          "category": "① 어색한 직역·톤 이탈 (Translationese)"
+        },
+        {
+          "type": "용어집 위반",
+          "detail": "워크스페이스 -> Space(금지어), AI 비서 -> AI Secretary(금지어)",
+          "category": "③ 브랜드 용어집 위반"
+        },
+        {
+          "type": "태그 손실",
+          "detail": "<strong> 태그 누락",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        },
+        {
+          "type": "CTA 길이 초과",
+          "detail": "'Let's start for free right now!' (영문 공백·문장부호 포함 31자 > 25자 제한 초과)",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-02",
+      "korean": "<strong>AI 비서</strong>가 회의록과 업무 요청을 자동 정리해 실수할 걱정을 덜어줍니다. 완성된 문서는 원클릭 내보내기로 팀 채널에 바로 공유하세요.",
+      "baselineEn": "<strong>AI Helper</strong> automatically organizes meeting notes and work requests, reducing your worry of making mistakes. Share completed documents directly to your team channel with a single-click output.",
+      "flaws": [
+        {
+          "type": "용어집 위반",
+          "detail": "AI 비서 -> AI Helper(금지어), 원클릭 내보내기 -> single-click output(금지어)",
+          "category": "③ 브랜드 용어집 위반"
+        },
+        {
+          "type": "직역·톤이탈",
+          "detail": "'reducing your worry of making mistakes'는 한국어 어순을 따른 밋밋한 직역",
+          "category": "① 어색한 직역·톤 이탈 (Translationese)"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-03",
+      "korean": "하나의 <strong>워크스페이스</strong>에서 실시간 공동 편집과 대시보드 공유가 가능합니다. 클릭 한 번으로 보고서 완성을 경험해 보세요.",
+      "baselineEn": "Real-time together editing and control board sharing are possible in one <strong>Workspace</strong>. Experience completing a report with one click.",
+      "flaws": [
+        {
+          "type": "용어집 위반",
+          "detail": "실시간 공동 편집 -> Real-time together editing(금지어), 대시보드 -> control board(금지어)",
+          "category": "③ 브랜드 용어집 위반"
+        },
+        {
+          "type": "직역·약한동사",
+          "detail": "'are possible' 수동적 문장 구조, 'Experience completing a report' 어색한 직역",
+          "category": "① 어색한 직역·톤 이탈 (Translationese)"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-04",
+      "korean": "{user_name}님, 역할 기반 접근 제어와 감사 로그로 팀 데이터를 안전하게 보호합니다. <a href=\"/security\">보안 아키텍처 보기</a>",
+      "baselineEn": "Dear {사용자_이름}, we safely protect team data with position access block and check history. View Security Architecture",
+      "flaws": [
+        {
+          "type": "변수 훼손",
+          "detail": "{user_name} 변수를 {사용자_이름}으로 임의 번역함",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        },
+        {
+          "type": "태그 손실",
+          "detail": "<a href=\"/security\"> 링크 태그 제거됨",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        },
+        {
+          "type": "용어집 위반",
+          "detail": "역할 기반 접근 제어 -> position access block, 감사 로그 -> check history",
+          "category": "③ 브랜드 용어집 위반"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-05",
+      "korean": "스타터 플랜: 무료(최대 5명) | 팀 요금제({plan}): 월 29,000원 ({{price}}/월), <strong>14일 무료 체험</strong> 제공 | 엔터프라이즈: 맞춤 견적(전담 매니저 지원)",
+      "baselineEn": "Beginner Plan: Free (up to 5 people) | Group Tier ({plan}): {{price}}/month, enjoy a two-week free experience | Corporate Plan: Tailored estimate (exclusive manager support)",
+      "flaws": [
+        {
+          "type": "의미·수치 누락",
+          "detail": "'월 29,000원' 표기 누락, '14일'을 'two-week'로 변경",
+          "category": "② 수치·제약 단서 누락"
+        },
+        {
+          "type": "용어집 위반",
+          "detail": "Beginner Plan, Group Tier, Corporate Plan, Tailored estimate, exclusive manager 모두 금지어 사용",
+          "category": "③ 브랜드 용어집 위반"
+        },
+        {
+          "type": "태그 손실",
+          "detail": "<strong> 태그 누락",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-06",
+      "korean": "안내: 모든 유료 플랜은 <strong>14일 무료 체험</strong> 종료 전 해지하지 않으면 자동 결제됩니다. 최초 결제 후 환불 기한 7일 이내 전액 환불 가능하며, 연간 결제 시 최대 30% 할인이 적용됩니다(단, 프로모션 중복 불가).",
+      "baselineEn": "Notice: Enjoy your 14-day free trial seamlessly across all paid plans. Full refunds are available within a week, and you can get up to 30% off with yearly pay.",
+      "flaws": [
+        {
+          "type": "의미 누락 (치명적)",
+          "detail": "'종료 전 해지하지 않으면 자동 결제됩니다' 핵심 과금 단서 완전 누락",
+          "category": "② 수치·제약 단서 누락"
+        },
+        {
+          "type": "의미 누락",
+          "detail": "'(단, 프로모션 중복 불가)' 제약 단서 누락",
+          "category": "② 수치·제약 단서 누락"
+        },
+        {
+          "type": "용어집 위반",
+          "detail": "환불 기한 7일 -> within a week, 연간 결제 -> yearly pay",
+          "category": "③ 브랜드 용어집 위반"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-07",
+      "korean": "팀의 생산성을 한 단계 높일 준비가 되셨나요? 지금 무료로 시작해보기 | 영업팀에 문의하기 | <a href=\"/pricing\">요금제 자세히 보기</a>",
+      "baselineEn": "Are you ready to raise your team's productivity to the next level? Start using it for free today | Ask our business team | <a href=\"/가격\">See pricing details</a>",
+      "flaws": [
+        {
+          "type": "CTA 길이 초과",
+          "detail": "'Start using it for free today' (영문 공백 포함 29자 > 25자 제한 초과)",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        },
+        {
+          "type": "용어집 위반",
+          "detail": "영업팀에 문의하기 -> Ask our business team",
+          "category": "③ 브랜드 용어집 위반"
+        },
+        {
+          "type": "태그 훼손",
+          "detail": "href=\"/pricing\"을 href=\"/가격\"으로 번역해 링크 깨짐",
+          "category": "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-08",
+      "korean": "Q1. 무료 체험이 끝나면 바로 요금이 청구되나요? A1. 체험 종료 3일 전 알림 메일을 보내드리며, 종료 전 해지하지 않으면 등록된 카드로 자동 결제됩니다. Q2. 팀 요금제에서 중간에 인원을 추가할 수 있나요? A2. 네, 워크스페이스 설정에서 언제든 좌석을 추가할 수 있으며 일할 계산됩니다.",
+      "baselineEn": "Q1. Will I be charged right after the free trial? A1. We send a reminder email before it ends, and it will be auto-paid. Q2. Can I add people mid-way in the Team Version? A2. Yes, you can add person slots anytime in Workroom settings with daily divided calculation.",
+      "flaws": [
+        {
+          "type": "의미·수치 누락",
+          "detail": "'체험 종료 3일 전'에서 '3일' 누락, '해지하지 않으면' 조건 생략",
+          "category": "② 수치·제약 단서 누락"
+        },
+        {
+          "type": "용어집 위반",
+          "detail": "Team Version, Workroom, person slots, daily divided calculation, auto-paid 모두 금지어",
+          "category": "③ 브랜드 용어집 위반"
+        }
+      ]
+    }
+  ],
+  "fourErrorCategories": [
+    "① 어색한 직역·톤 이탈 (Translationese)",
+    "② 수치·제약 단서 누락",
+    "③ 브랜드 용어집 위반",
+    "④ HTML 태그·변수 손상 및 CTA 길이 초과"
+  ]
+}

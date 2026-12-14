@@ -56,29 +56,34 @@
   ],
   "distorted_statements_mapping": [
     {
+      "id": "D01",
       "original": "김 이병이 심각한 우울증에 걸려 매사에 무기력함.",
-      "converted": "김 이병은 3일 연속 점심 식판의 2/3를 남기고, 일과 대기 시간 동안 고개를 숙인 채 대답하지 않음.",
-      "reason": "의학적 병명 단정 배제, 관찰 가능한 행동 팩트 기술"
+      "learner_converted": "",
+      "learner_reason": ""
     },
     {
+      "id": "D02",
       "original": "박 일병이 관심병사 티를 내며 부대 분위기를 흐림.",
-      "converted": "박 일병은 배식 시간 중 식판을 강하게 내려놓고 '양이 적다'며 큰 소리를 2회 냄.",
-      "reason": "주관적 낙인 표현 배제, 발화 횟수와 행동 사실 명시"
+      "learner_converted": "",
+      "learner_reason": ""
     },
     {
+      "id": "D03",
       "original": "이 이병은 대인기피증이 있어 전우들과 어울리지 못함.",
-      "converted": "이 이병은 휴식 시간에 분대원들과 대화하지 않고 침상 구석에서 모포를 덮고 있음.",
-      "reason": "심리학적 진단 배제, 구체적 장소와 행동 묘사"
+      "learner_converted": "",
+      "learner_reason": ""
     },
     {
+      "id": "D04",
       "original": "최 이병은 군기 해이로 매사에 불평불만을 일삼음.",
-      "converted": "최 이병은 지난 1주일간 전투복 치수와 배식량에 대해 분대장에게 4회 구두 건의함.",
-      "reason": "도덕적/군기적 가치 판단 배제, 건의 횟수 객관화"
+      "learner_converted": "",
+      "learner_reason": ""
     },
     {
+      "id": "D05",
       "original": "정 이병이 불안장애로 손을 떨며 사격을 거부함.",
-      "converted": "정 이병은 사격 대기선에서 양손을 떨며 '격발하기 두렵다'고 1회 발화함.",
-      "reason": "병명 단정 배제, 실제 인용 발화와 신체 관찰 기록"
+      "learner_converted": "",
+      "learner_reason": ""
     }
   ],
   "forbidden_words": [
@@ -88,39 +93,39 @@
     },
     {
       "word": "불안장애",
-      "alternative": "손 떨림, 식은땀, 안절부절못하는 행동 관찰"
+      "alternative": ""
     },
     {
       "word": "관심병사",
-      "alternative": "초기 적응 관찰 대상 장병"
+      "alternative": ""
     },
     {
       "word": "대인기피",
-      "alternative": "대화 단절, 식당 단독 이동 관찰"
+      "alternative": ""
     },
     {
       "word": "군기해이",
-      "alternative": "규정 복장 불일치, 지시 지연 이행"
+      "alternative": ""
     },
     {
       "word": "정신이상",
-      "alternative": "맥락에 맞지 않는 발화 관찰"
+      "alternative": ""
     },
     {
       "word": "꾀병",
-      "alternative": "의무대 진료 희망 호소"
+      "alternative": ""
     },
     {
       "word": "부적응자",
-      "alternative": "현장 체크리스트 집중 관찰 장병"
+      "alternative": ""
     },
     {
       "word": "폐급",
-      "alternative": "(완전 사용 금지, 인격 모독 금지)"
+      "alternative": ""
     },
     {
       "word": "의지박약",
-      "alternative": "체력 및 피로 누적 호소"
+      "alternative": ""
     }
   ],
   "sop_6_steps": [
@@ -137,7 +142,7 @@
     {
       "step": 3,
       "name": "기록한다",
-      "action": "시간, 장소, 발화, 행동 팩트 중심 일지 작성 (단정어 배제)"
+      "action": "시간, 장소, 발화, 행동 팩트 중심 일지 작성 (단정어 배제; 단, 긴급 안전 위협 시 선 보고·후 기록)"
     },
     {
       "step": 4,
@@ -154,5 +159,9 @@
       "name": "후속확인한다",
       "action": "전문가 조치 후 일상 적응 상태를 주기적으로 재확인"
     }
-  ]
+  ],
+  "urgent_bypass_rule": {
+    "trigger": "1. 관찰한다 또는 2. 경청한다 단계에서 자해·타해·신체 응급 등 안전 위협 징후 포착 시",
+    "action": "3. 기록한다 단계를 기다리지 않고 즉시 안전 확보·1인 동반 유지 후 3분 내 지휘관·병영생활전문상담관·의무대 긴급 보고 및 연계(사후 사실 기록)"
+  }
 }

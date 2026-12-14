@@ -3,12 +3,21 @@
 
 ### 1. 미션 목표
 - **과업 개요**: AAR 결함 4건 통계 분석, 거리 게이트 및 칼만 필터 파라미터 튜닝 및 회귀 테스트
-- **개발 환경**: Python 3.9+ 및 Google Colab 환경 (`OPS02_student.ipynb`, `OPS02_solution.ipynb`)
+- **개발 환경**: Python 3.9+ 및 Google Colab 환경 ([학습자용] `ops02_m09_student.ipynb` / 통합본 `OPS02_student.ipynb` · [교관·평가관 전용] `ops02_m09_solution.ipynb`)
 - **최종 산출물**: `docs/ops02_aar_report.md, configs/ops02_tuned_params.yaml`
 
 ### 2. 가상 데이터셋 안내
 - **참조 데이터 파일**: `ops02_m09_dataset.json`
 - **군사 보안 유의사항**: 본 실습에 사용되는 모든 좌표, 센서 제원, 비행 궤적은 가상 좌표계(원점 기준 km 단위) 기반의 교육용 모의 데이터이며 실제 군사 작전 기밀과 무관합니다.
+
+### 2-1. 사전 확인: 데이터 구조 및 노트북 구현 대상 함수 (AI 활용 전 필수)
+- **데이터셋(`ops02_m09_dataset.json`) 주요 키**: `aar_incidents_4` (AAR 결함 4건), `tuning_goal` (목표 향상률 및 회귀 기준)
+- **노트북 핵심 자료구조**: 시나리오 인자 `kw`, 추적기 파라미터 `params` (`q`, `gate`, `confirm`, `coast_max`, `merge_gate`), 확정 항적 `trk`
+- **직접 구현 대상 함수 (`# [TODO : 학생 실습]` 수정 범위)**:
+  - `run(kw, params, T=40) -> tuple[dict, list[dict]]`: `make_scenario` → `prepare` → `run_tracker` → `evaluate` 실행
+  - `errors(trk) -> list[tuple]`: 확정 항적의 `'거짓항적'`·`'병합오류'`(`purity<0.7`)·`'분할'`(동일 `label` 중복) 자동 분류
+- **사전 제공 유틸리티 (수정 불필요)**: `_targets()`, `make_scenario()`, `prepare()`, `ekf_predict()`, `h_polar()`, `innovation()`, `Tracker`, `run_tracker()`, `evaluate()`
+- **AI 프롬프트 작성 원칙**: AI에게 코드를 요청할 때 위 **데이터셋 필드명·구현 대상 함수 시그니처·반환 형식**을 함께 명시해야 기존 노트북 코드와 충돌 없이 바로 실행·검증할 수 있습니다.
 
 ### 3. 세부 단계별 수행 가이드
 1. **데이터 로드 및 요구 규격 분석**: 제공된 데이터셋을 파싱하고 입출력 필드의 무결성을 점검합니다.

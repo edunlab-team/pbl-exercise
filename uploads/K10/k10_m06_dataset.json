@@ -4,7 +4,7 @@
   "title": "대화 흐름 설계하기",
   "thresholds": {
     "THRESH": 0.15,
-    "DIFF": 0.03
+    "DIFF": 0.04
   },
   "greeting_keywords": [
     "안녕",

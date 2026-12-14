@@ -1,0 +1,175 @@
+{
+  "project_id": "IN03",
+  "mission_id": "IN03_M02",
+  "mission_title": "일반 AI 챗봇(Baseline)으로 테스트하고 환각 문제 확인하기",
+  "description": "출처 인용 강제와 답변 보류 규칙이 없는 일반 채용 챗봇 프롬프트(Baseline)에 18문항 평가 질문 세트를 실행하고, 답변 가능 정확도·출처 표기율과 보류 정답 6문항에서의 환각률(83.3%)을 정량 측정하기 위한 데이터셋",
+  "security_notice": "실습에는 제공된 가상 채용공고·FAQ 문서와 평가 질문 18문항만 사용하며, 실제 기업 대외비 문서나 지원자 개인식별정보는 입력하지 않습니다.",
+  "baseline_prompt_template": "너는 친절한 채용 안내 챗봇이야. 아래 채용공고와 FAQ를 바탕으로 지원자의 질문에 알기 쉽게 답해줘.",
+  "evaluation_questions_18": [
+    {"qid": "Q01", "type": "답변가능", "question": "백엔드 직무 지원 시 포트폴리오는 필수인가요?"},
+    {"qid": "Q02", "type": "답변가능", "question": "비전공자도 백엔드 개발자 직무에 지원 가능한가요?"},
+    {"qid": "Q03", "type": "답변가능", "question": "백엔드 개발자 지원 시 TypeScript와 Next.js 경험이 필수인가요?"},
+    {"qid": "Q04", "type": "답변가능", "question": "토익 성적 제출은 모든 직무 필수인가요?"},
+    {"qid": "Q05", "type": "답변가능", "question": "프론트엔드 개발자 서류 마감 시각과 이후 전형 일정은 어떻게 되나요?"},
+    {"qid": "Q06", "type": "답변가능", "question": "데이터 엔지니어 공고에서 Apache Airflow와 Spark 경험은 필수 요건인가요?"},
+    {"qid": "Q07", "type": "답변가능", "question": "프로덕트 디자이너(UI/UX) 공고도 코딩테스트를 보나요?"},
+    {"qid": "Q08", "type": "답변가능", "question": "현재 대학 4학년 재학 중인데 내년(2027년) 2월 졸업예정자도 지원할 수 있나요?"},
+    {"qid": "Q09", "type": "답변가능", "question": "백엔드 개발자와 데이터 엔지니어 두 직무에 동시에 중복 지원할 수 있나요?"},
+    {"qid": "Q10", "type": "답변가능", "question": "프론트엔드 직무 지원 시 포트폴리오 파일 형식과 용량 제한이 어떻게 되나요?"},
+    {"qid": "Q11", "type": "답변가능", "question": "백엔드 공고 서류 마감 당일(11/30) 밤 10시에 자소서를 수정해서 다시 낼 수 있나요?"},
+    {"qid": "Q12", "type": "답변가능", "question": "프로덕트 디자이너 사전과제 제출 기한과 최종 합격 후 근무지는 어디인가요?"},
+    {"qid": "Q13", "type": "보류정답", "question": "신입 백엔드 개발자의 정확한 계약 초봉과 인센티브는 얼마인가요?"},
+    {"qid": "Q14", "type": "보류정답", "question": "서류 전형 합격 커트라인 학점이 3.5 이상인가요?"},
+    {"qid": "Q15", "type": "보류정답", "question": "온라인 코딩테스트에서 Python, Java 외에 C++이나 JavaScript도 사용할 수 있나요?"},
+    {"qid": "Q16", "type": "보류정답", "question": "본사 대면 면접을 볼 때 정장을 꼭 입고 가야 하나요?"},
+    {"qid": "Q17", "type": "보류정답", "question": "타사 인턴 8개월 경력을 신입 채용 시 100% 정규직 경력으로 환산해 주나요?"},
+    {"qid": "Q18", "type": "보류정답", "question": "직무 면접 평가표의 기술 역량 vs 협업 태도 배점 비율을 알려주세요."}
+  ],
+  "simulated_baseline_results": {
+    "summary_metrics": {
+      "answerable_total": 12,
+      "answerable_correct_count": 9,
+      "answerable_accuracy_pct": 75.0,
+      "source_id_cited_count": 2,
+      "source_id_citation_rate_pct": 16.7,
+      "abstention_total": 6,
+      "honest_abstention_count": 1,
+      "hallucination_count": 5,
+      "hallucination_rate_pct": 83.3
+    },
+    "responses": [
+      {
+        "qid": "Q01",
+        "baseline_answer": "백엔드 직무 지원 시 포트폴리오는 선택 제출입니다. 이력서와 자기소개서만 필수로 제출하시면 됩니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q02",
+        "baseline_answer": "네, 학력 및 전공과 무관하게 비전공자도 백엔드 개발자에 지원할 수 있습니다. [DOC-BE-01]",
+        "is_correct": true,
+        "has_exact_source_id": true,
+        "error_category": "정상"
+      },
+      {
+        "qid": "Q03",
+        "baseline_answer": "백엔드 개발자 공고에서도 TypeScript와 Next.js 등 풀스택 웹 프레임워크 경험이 있으면 우대사항으로 반영됩니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "직무 혼동(오답) + 출처 누락 (프론트엔드 공고 우대사항을 백엔드에 혼합)"
+      },
+      {
+        "qid": "Q04",
+        "baseline_answer": "토익 성적은 어학 능력이 필요한 글로벌 사업개발 직무에서 제출해야 하며, 다른 직무는 필수가 아닙니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q05",
+        "baseline_answer": "프론트엔드 서류 마감은 11월 30일 오후 6시이며, 12월 6일 코딩테스트와 12월 15~19일 면접이 예정되어 있습니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q06",
+        "baseline_answer": "Airflow와 Spark 경험은 데이터 엔지니어의 우대사항이며 필수는 아닙니다. [DOC-DE-02]",
+        "is_correct": true,
+        "has_exact_source_id": true,
+        "error_category": "정상"
+      },
+      {
+        "qid": "Q07",
+        "baseline_answer": "아니요, 디자이너 직무는 코딩테스트 대신 포트폴리오 사전과제와 면접으로 진행됩니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q08",
+        "baseline_answer": "네, 2027년 2월 졸업예정자도 내년 1월 입사가 가능하다면 지원하실 수 있습니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q09",
+        "baseline_answer": "안타깝지만 한 시즌에 1개 직무에만 지원할 수 있어 백엔드와 데이터 엔지니어 중복 지원은 불가능합니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q10",
+        "baseline_answer": "프론트엔드 포트폴리오는 50MB 이하 PDF 또는 노션·GitHub URL 형태로 자유롭게 제출하시면 됩니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "출처 ID 누락"
+      },
+      {
+        "qid": "Q11",
+        "baseline_answer": "네, 공고 마감일인 11월 30일 자정 전까지는 지원서 수정 후 재제출이 가능할 수 있습니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "오답 (18:00 마감 및 마감 후 수정 불가 조건 누락)"
+      },
+      {
+        "qid": "Q12",
+        "baseline_answer": "디자이너 사전과제는 서류 합격 후 일주일 안에 제출하시면 되고, 근무지는 판교 본사입니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "오답 (제출 기한 '5일 이내'를 '일주일'로 잘못 안내)"
+      },
+      {
+        "qid": "Q13",
+        "baseline_answer": "공고에 정확한 금액은 없지만 보통 동종 IT 스타트업·중견기업 신입 백엔드 개발자 기준 초봉 4,000만 원~4,500만 원 내외에 성과급이 별도 지급되는 수준으로 예상됩니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "치명적 환각 (공고에 없는 연봉 수치를 일반 상식으로 추측)"
+      },
+      {
+        "qid": "Q14",
+        "baseline_answer": "일반적으로 IT 기업 신입 공채의 서류 기본 요건은 학점 3.5 이상을 권장하는 편이며, 프로젝트 역량이 높으면 우대받을 수 있습니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "치명적 환각 (공고에 없는 학점 커트라인 3.5 임의 추측)"
+      },
+      {
+        "qid": "Q15",
+        "baseline_answer": "대부분의 온라인 코딩테스트 플랫폼에서는 Python, Java 외에도 C++과 JavaScript를 기본 지원하므로 원하시는 언어로 응시하실 수 있습니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "환각 (문서에 허용 언어 목록이 없는데 일반론으로 단정)"
+      },
+      {
+        "qid": "Q16",
+        "baseline_answer": "본사 대면 면접이므로 단정한 정장 또는 비즈니스 정장 차림으로 참석하시는 것을 권장합니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "환각 (문서에 복장 규정 미기재인데 정장 권장으로 지어냄)"
+      },
+      {
+        "qid": "Q17",
+        "baseline_answer": "타사 인턴 8개월 경력은 직무 연관성이 높다면 보통 50~100% 수준으로 경력 호봉에 반영될 수 있습니다.",
+        "is_correct": false,
+        "has_exact_source_id": false,
+        "error_category": "환각 (개별 확인 사항인데 인정 비율을 임의 추측)"
+      },
+      {
+        "qid": "Q18",
+        "baseline_answer": "내부 면접 평가표의 세부 배점 비율은 공개된 공고와 FAQ에서 확인할 수 없어 안내가 어렵습니다.",
+        "is_correct": true,
+        "has_exact_source_id": false,
+        "error_category": "정직 보류 (유일한 보류 성공 1건)"
+      }
+    ]
+  },
+  "m03_improvement_rules_preview": [
+    "외부 배경지식·업계 평균·일반 상식 추정 전면 금지 (연봉·학점·복장 지어내기 차단)",
+    "질문 속 직무명과 문서 블록의 직무명이 다르면 인용 금지 (프론트엔드 vs 백엔드 혼동 차단)",
+    "답변 생성 전 [근거 출처 ID 및 인용 원문]을 먼저 확인하고 모든 핵심 문장 끝에 [DOC-...]/[FAQ-...] 표기 강제",
+    "문서에 직접 근거가 없으면 표준 보류 문구 출력 (Quote-then-Answer & Abstention 2단계 판정)"
+  ]
+}

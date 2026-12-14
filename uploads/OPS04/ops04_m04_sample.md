@@ -3,15 +3,21 @@
 
 ### 1. 미션 목표
 - **과업 개요**: 핵심 방어자산(지휘소·인프라) 거리 및 도달 예상 시간(TTI) 연계 다차원 위협 평가 고도화
-- **개발 환경**: Python 3.10+ 및 Google Colab (`ops04_m04_student.ipynb`, `ops04_m04_solution.ipynb`, 전체 통합 `OPS04_student.ipynb`)
+- **개발 환경**: Python 3.10+ 및 Google Colab (학생 실습용 `ops04_m04_student.ipynb` (또는 전체 통합 `OPS04_student.ipynb`) · 정답 해설 `ops04_m04_solution.ipynb`은 **[교관·평가관 전용 / 사후 대조용]**)
 - **최종 산출물**: `src/models/ops04_advanced_detector.py, 예외 탐지 테스트 결과`
 
 ### 2. 가상 데이터셋 안내
 - **참조 데이터 파일**: `ops04_m04_dataset.json`
 - **군사 보안 및 HITL 유의사항**: 본 실습의 모든 좌표(원점 기준 km), 비행체 유형(추상 범주), 위협 등급·대응 점수는 교육용 가상 데이터이며 실제 무기 제원·부대 정보는 사용하지 않습니다. 산출되는 대응 순위는 지휘관 승인을 위한 '권고'이며 자동 승인·자동 실행은 허용되지 않습니다.
 
+### 2-1. 사전 확인: 데이터 구조·노트북 구현 대상 함수 및 산출물 저장 절차
+- **데이터셋 주요 키 (`ops04_m04_dataset.json`)**: `virtual_assets`, `model_features`, `scoring_formula`, `parameters`(`tau=300, p_min=0.5, value_pow=1.0, jump_max=2.0`), `test_situations_3`
+- **직접 구현 대상 함수 (`[TODO]`)**: `advanced_rank(df, clf, w=None)` — 입력: 항적 `df`, 분류기 `clf`, 가중치 `w` → 반환: `id, asset, tti_s, p_threat, spoof_flag, score, urgent_pred` 컬럼 `pd.DataFrame`
+- **수정 범위 유의**: 노트북에 이미 제공된 공통 보조 함수(`make_raid`, `geometry`, `features` 등)는 수정하지 않고, `raise NotImplementedError`가 선언된 `[TODO]` 함수 본문만 구현한 뒤 셀을 실행하세요.
+- **산출물 저장 절차**: `os.makedirs('src/models', exist_ok=True)` 후 `%%writefile src/models/ops04_advanced_detector.py` 및 예외 탐지 테스트 결과 저장
+
 ### 3. 세부 단계별 수행 가이드
-1. **M4 코드를 실행해 Baseline과 고도화 모델의 재현율·정밀도를 비교한다.**: `guideSteps`의 수행 절차 및 AI 협업 가이드(프롬프트·검증 포인트)를 따라 실행·검증합니다.
+1. **advanced_rank(df, clf, w=None) 함수를 구현하고 Baseline과 재현율·정밀도를 비교한다.**: `guideSteps`의 수행 절차 및 AI 협업 가이드(프롬프트·검증 포인트)를 따라 실행·검증합니다.
 2. **기만·스푸핑 오판 건수 변화를 확인한다.**: `guideSteps`의 수행 절차 및 AI 협업 가이드(프롬프트·검증 포인트)를 따라 실행·검증합니다.
 3. **10초 경과 후 상위 5개의 도달시간과 점수가 다시 계산되는지 확인한다.**: `guideSteps`의 수행 절차 및 AI 협업 가이드(프롬프트·검증 포인트)를 따라 실행·검증합니다.
 4. **도전 과제 및 파라미터 튜닝 최적화**: `guideSteps`의 수행 절차 및 AI 협업 가이드(프롬프트·검증 포인트)를 따라 실행·검증합니다.

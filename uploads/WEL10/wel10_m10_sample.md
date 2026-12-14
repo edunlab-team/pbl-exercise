@@ -8,8 +8,8 @@
 
 ### 2. 가상 데이터셋 안내
 - 파일명: `wel10_m10_dataset.json`
-- `guidebook_toc`: 5개 장 표준 목차 구조 및 필수 포함 항목
-- `governance_spec`: 개정 관리표 및 지휘관/의무 감수 서명 서식
+- `guidebook_structure_5chapters`: 5개 장 표준 목차 구조 및 필수 포함 항목
+- `governance_requirements`: 개정 관리표 및 지휘관/의무 감수 서명 서식
 
 ### 3. 세부 단계별 수행 가이드
 1. **5개 장 교안 편철**: 1장 개요, 2장 SOP, 3장 시나리오, 4장 평가루브릭, 5장 AAR을 통합합니다.

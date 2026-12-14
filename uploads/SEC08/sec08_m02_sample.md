@@ -9,7 +9,8 @@
 ### 2. 가상 데이터셋 안내
 - 파일명: `sec08_m02_dataset.json`
 - 수록 데이터: 8대 필수 안전 수칙(S1~S8), 방호 3단계 발령 기준
-- 실습 도구: `SEC08_student.ipynb` (또는 `SEC08_workbook.ipynb`)
+- 학습자용 실습 워크북: `sec08_m02_student.ipynb` (통합 실습 시 `SEC08_student.ipynb`) — 코드 내 `# [작성 위치]` 주석 영역을 직접 채워 실행
+- 교관·평가관용 정답 완성 워크북: `sec08_m02_workbook.ipynb` (통합 확인 시 `SEC08_workbook.ipynb`) — `# [정답 예시]` 수록 (실습 완료 후 대조·채점용)
 
 ### 3. 검증 지표 및 PASS 기준
 - SOP 단계별 세부 절차 100% 명시
@@ -17,5 +18,5 @@
 - 교차 검토를 통한 모호 표현(신속히/적절히) 전수 정량화
 
 ### 4. 산출물 제출 가이드
-- 제출 파일: `sop/sec08_field_checklist.md 및 SOP 흐름도`
+- 제출 파일: `sop/sec08_field_checklist.md`, `SOP 흐름도` 및 `휴대용 요약 카드(1-Page Pocket Guide)`
 - 작성 방식: 실습 워크북 내 안내 셀을 실행하고 AI Co-pilot과 질의하여 마크다운 파일로 완성·저장합니다.

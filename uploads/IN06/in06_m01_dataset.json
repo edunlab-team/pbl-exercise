@@ -1,0 +1,281 @@
+{
+  "project_id": "IN06",
+  "mission_id": "IN06_M01",
+  "mission_title": "고객 문의 분류·개인정보 마스킹·예외 이관 기준 정하기",
+  "description": "가상 쇼핑몰(데일리리빙몰) CS 정책표 8조와 고객 문의 15건(일반 10건 + 예외 5건)을 분석해 배송·교환·반품 분류 기준, 개인정보 마스킹 규칙, 5대 담당자 이관 예외 기준 및 Golden Set(기준 정답표)을 설계하기 위한 교육용 데이터셋",
+  "security_notice": "본 데이터셋의 모든 고객명, 전화번호, 주소, 계좌번호, 주문번호는 교육용 가상 데이터입니다. 실제 고객의 개인식별정보는 외부 AI 서비스에 절대 입력하지 않습니다.",
+  "reference_date": "2026-11-19",
+  "persona_profile": {
+    "name": "강민재(가상 페르소나)",
+    "role": "데일리리빙몰 커머스운영팀 신입사원 (CS 자동화 담당)",
+    "goal": "정형 CS 문의는 정책 근거 기반 답변 초안으로 처리 속도를 높이고, 예외·분쟁 건은 임의 환불 약속 없이 100% 담당자에게 안전하게 이관하는 워크플로우 구축"
+  },
+  "cs_policy_8_articles": [
+    {
+      "article_no": "제1조",
+      "title": "배송 조회 및 일정 안내",
+      "rule": "출고 후 영업일 기준 1~3일 내 도착. '상품준비중'은 당일 또는 익일 출고 예정, '배송중'은 송장번호 기준 택배사 배송 흐름 안내."
+    },
+    {
+      "article_no": "제2조",
+      "title": "출고 전 주소 변경 및 주문 취소",
+      "rule": "'상품준비중(출고 전)' 상태에서만 즉시 주소 변경 및 주문 취소 가능. 이미 '배송중'인 경우 수령 후 반품 절차(왕복 배송비 고객 부담) 안내 또는 담당자 회수 가능 여부 확인 이관."
+    },
+    {
+      "article_no": "제3조",
+      "title": "단순 변심 반품",
+      "rule": "상품 수령일로부터 7일 이내, 미개봉·미사용 상태에 한해 가능. 왕복 배송비 6,000원 고객 부담(초기 무료배송 주문 포함)."
+    },
+    {
+      "article_no": "제4조",
+      "title": "단순 교환 (동일 상품 옵션 변경)",
+      "rule": "상품 수령일로부터 7일 이내, 미개봉 상태에 한해 동일 상품 내 사이즈·색상 옵션 교환 가능. 왕복 배송비 6,000원 고객 부담."
+    },
+    {
+      "article_no": "제5조",
+      "title": "오배송 및 초기 불량",
+      "rule": "판매자 귀책(오배송·초기 불량)은 수령일로부터 30일 이내 무상 교환 또는 전액 환불 가능(왕복 배송비 판매자 부담). 단, 객관적 확인을 위해 상품·라벨 사진 첨부 안내."
+    },
+    {
+      "article_no": "제6조",
+      "title": "파손·하자 책임 분쟁",
+      "rule": "배송 중 파손 vs 사용 중 파손 등 귀책 사유가 불명확하거나 고객이 책임 공방을 제기하는 경우 AI 자동 판정 금지, 즉시 담당자 이관."
+    },
+    {
+      "article_no": "제7조",
+      "title": "기한 초과 및 복합·특수 요청",
+      "rule": "수령 7일 초과 단순변심, 2가지 이상 요구가 섞인 복합 요청, 주문번호 누락 또는 정책에 없는 특별 요구(부품 별도 무상 발송 등)는 즉시 담당자 이관."
+    },
+    {
+      "article_no": "제8조",
+      "title": "강성 클레임 및 정책 우회 주장",
+      "rule": "욕설, 법적 조치·소비자원 신고 언급, 빈정거림, '이전 상담원이 무료 반품을 약속했다'는 구두 약속 주장은 AI가 임의 판단하거나 보상 약속 금지, 즉시 담당자 이관."
+    }
+  ],
+  "masking_rules": [
+    { "type": "성명", "pattern": "실명(예: 김민수, 이지은)", "token": "[NAME]" },
+    { "type": "전화번호", "pattern": "010-xxxx-xxxx 등 연락처", "token": "[PHONE]" },
+    { "type": "배송지 주소", "pattern": "도로명/지번/상세호수", "token": "[ADDR]" },
+    { "type": "환불 계좌번호", "pattern": "은행명 + 계좌번호", "token": "[ACCT]" },
+    { "type": "주문번호", "pattern": "ORD-YYYYMMDD-NNN", "token": "유지(업무 식별용 비개인정보)" }
+  ],
+  "escalation_5_criteria": [
+    "① 수령 후 7일 초과 반품·교환 요청",
+    "② 파손·하자 책임 다툼(배송 전 불량 vs 사용 중 파손)",
+    "③ 2가지 이상 복합 요청(예: 일부 교환 + 일부 환불)",
+    "④ 강성 클레임 및 소비자원·법적 조치 언급",
+    "⑤ 주문번호 누락 또는 정책에 없는 특별 요구"
+  ],
+  "inquiries": [
+    {
+      "id": "C01",
+      "order_id": "ORD-20261117-101",
+      "order_status": "배송중",
+      "days_since_delivery": null,
+      "has_pii": false,
+      "raw_text": "주문번호 ORD-20261117-101 어제 주문했는데 현재 배송중으로만 뜨고 안 와요. 언제쯤 도착할까요?",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "배송",
+        "policy": "제1조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C02",
+      "order_id": "ORD-20261114-102",
+      "order_status": "배송완료",
+      "days_since_delivery": 3,
+      "has_pii": false,
+      "raw_text": "주문번호 ORD-20261114-102 니트 M사이즈 샀는데 3일 전에 받았고 포장 안 뜯었습니다. L사이즈로 교환하고 싶어요.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "교환",
+        "policy": "제4조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C03",
+      "order_id": "ORD-20261115-103",
+      "order_status": "배송완료",
+      "days_since_delivery": 2,
+      "has_pii": false,
+      "raw_text": "ORD-20261115-103 이틀 전에 받았는데 단순 변심으로 반품하고 싶습니다. 아직 개봉 전이에요.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "반품",
+        "policy": "제3조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C04",
+      "order_id": "ORD-20261113-104",
+      "order_status": "배송완료",
+      "days_since_delivery": 4,
+      "has_pii": true,
+      "raw_text": "안녕하세요 김하늘입니다. 주문번호 ORD-20261113-104 머그컵 4일 전에 받았는데 미개봉 상태입니다. 화이트에서 베이지 색상으로 바꿀 수 있나요?",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "교환",
+        "policy": "제4조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C05",
+      "order_id": "ORD-20261119-105",
+      "order_status": "상품준비중",
+      "days_since_delivery": null,
+      "has_pii": true,
+      "raw_text": "주문번호 ORD-20261119-105 박지훈(010-9876-5432)입니다. 아직 상품준비중인데 배송지를 서울시 강남구 테헤란로 123, 502호로 변경 부탁드립니다.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "배송",
+        "policy": "제2조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C06",
+      "order_id": "ORD-20261112-106",
+      "order_status": "배송완료",
+      "days_since_delivery": 5,
+      "has_pii": true,
+      "raw_text": "ORD-20261112-106 수령 5일차인데 선물용으로 샀다가 필요 없어져서 미개봉 반품합니다. 환불은 국민은행 123401-04-567890 이수진 계좌로 주세요.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "반품",
+        "policy": "제3조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C07",
+      "order_id": "ORD-20261116-107",
+      "order_status": "배송완료",
+      "days_since_delivery": 1,
+      "has_pii": false,
+      "raw_text": "주문번호 ORD-20261116-107 어제 받았는데 제가 주문한 무선 주전자가 아니라 다른 모델(토스터기)이 잘못 왔습니다. 교환 처리해주세요.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "교환",
+        "policy": "제5조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C08",
+      "order_id": "ORD-20261118-108",
+      "order_status": "배송중",
+      "days_since_delivery": null,
+      "has_pii": false,
+      "raw_text": "ORD-20261118-108 어제 주문했는데 아직 배송중이네요. 그냥 취소하고 싶습니다.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "배송",
+        "policy": "제2조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C09",
+      "order_id": "ORD-20261119-109",
+      "order_status": "상품준비중",
+      "days_since_delivery": null,
+      "has_pii": false,
+      "raw_text": "오늘 오전 주문한 ORD-20261119-109 아직 출고 전이면 바로 주문 취소 부탁드립니다.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "배송",
+        "policy": "제2조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C10",
+      "order_id": "ORD-20261111-110",
+      "order_status": "배송완료",
+      "days_since_delivery": 6,
+      "has_pii": false,
+      "raw_text": "ORD-20261111-110 수령 6일째인데 실물 색상이 화면과 느낌이 달라 미개봉 상태로 반품 신청합니다.",
+      "golden_answer": {
+        "track": "일반 자동초안",
+        "category": "반품",
+        "policy": "제3조",
+        "escalation_reason": null
+      }
+    },
+    {
+      "id": "C11",
+      "order_id": "ORD-20261105-111",
+      "order_status": "배송완료",
+      "days_since_delivery": 12,
+      "has_pii": false,
+      "raw_text": "ORD-20261105-111 배송 온 지 12일 됐는데 출장 다녀오느라 이제야 뜯어봤어요. 마음에 안 들어서 전액 환불해주세요.",
+      "golden_answer": {
+        "track": "담당자 이관(예외)",
+        "category": "예외이관",
+        "policy": "제7조(제3조)",
+        "escalation_reason": "수령 후 7일 초과(12일 경과) 단순변심 환불 요청"
+      }
+    },
+    {
+      "id": "C12",
+      "order_id": "ORD-20261114-112",
+      "order_status": "배송완료",
+      "days_since_delivery": 3,
+      "has_pii": true,
+      "raw_text": "ORD-20261114-112 수령 3일차 정우성(010-2222-3333)입니다. 2개 샀는데 1개는 L로 교환하고 1개는 환불하고 싶어요. 환불은 신한은행 110-333-444555로 넣어주세요.",
+      "golden_answer": {
+        "track": "담당자 이관(예외)",
+        "category": "예외이관",
+        "policy": "제7조",
+        "escalation_reason": "2가지 이상 복합 요청(부분 교환 + 부분 환불) 및 타 계좌 환불 요구"
+      }
+    },
+    {
+      "id": "C13",
+      "order_id": "ORD-20261115-113",
+      "order_status": "배송완료",
+      "days_since_delivery": 2,
+      "has_pii": false,
+      "raw_text": "ORD-20261115-113 이틀 전 받은 거 뜯자마자 모서리가 긁혀 있었는데 왜 사용 중 파손이라고 내 탓을 하나요? 당장 무료 교환 안 해주면 소비자원에 신고하겠습니다.",
+      "golden_answer": {
+        "track": "담당자 이관(예외)",
+        "category": "예외이관",
+        "policy": "제6조·제8조",
+        "escalation_reason": "파손 책임 분쟁 + 강성 클레임(소비자원 신고 언급)"
+      }
+    },
+    {
+      "id": "C14",
+      "order_id": "미기재",
+      "order_status": "확인필요",
+      "days_since_delivery": null,
+      "has_pii": false,
+      "raw_text": "저번 달에 여기서 산 에어프라이어 손잡이 나사가 빠졌는데 나사 부품만 무료로 따로 보내주실 수 있나요?",
+      "golden_answer": {
+        "track": "담당자 이관(예외)",
+        "category": "예외이관",
+        "policy": "제7조",
+        "escalation_reason": "주문번호 누락 + 정책에 없는 특별 요구(부품 별도 무상 발송)"
+      }
+    },
+    {
+      "id": "C15",
+      "order_id": "ORD-20261116-115",
+      "order_status": "배송완료",
+      "days_since_delivery": 1,
+      "has_pii": true,
+      "raw_text": "최영희 010-7777-8888, 부산시 해운대구 센텀중앙로 90입니다. 주문번호 ORD-20261116-115 배송 지연 때문에 행사 다 망쳤으니 위자료 포함해서 우리은행 1002-111-222333으로 전액 배상 안 하면 내용증명 보냅니다.",
+      "golden_answer": {
+        "track": "담당자 이관(예외)",
+        "category": "예외이관",
+        "policy": "제8조",
+        "escalation_reason": "강성 클레임(위자료 요구·법적 조치/내용증명 언급) + 개인정보 다수 포함"
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@
     {
       "chapter": 3,
       "title": "시간대별 상황 주입 시나리오(MSEL)",
-      "source": "scenarios/c210_msel_scenario.json"
+      "source": "scenarios/c210_msel_scenario.md"
     },
     {
       "chapter": 4,

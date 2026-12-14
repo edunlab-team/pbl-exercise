@@ -1,0 +1,59 @@
+{
+  "projectId": "IN04",
+  "missionId": "IN04_M04",
+  "title": "AI 번역안 직역·누락 교정 및 수정 전후 비교표 완성하기(HITL)",
+  "m03LocalizedDraftForReview": [
+    {
+      "sectionId": "SEC-01",
+      "korean": "일 잘하는 팀의 비밀, <strong>FlowSync AI 워크스페이스</strong>. AI 비서가 반복 업무 시간을 아껴주는 데 도움을 줄 수 있습니다. 지금 무료로 시작해보기",
+      "aiDraftEn": "The secret of high-performing teams, <strong>FlowSync AI Workspace</strong>. Cut repetitive work in half with your AI Assistant. Start Free Trial",
+      "editorialHint": "'The secret of high-performing teams'를 'The AI Assistant Behind High-Performing Teams' 또는 동사 중심 헤드라인으로 더 임팩트 있게 다듬을 수 있음"
+    },
+    {
+      "sectionId": "SEC-02",
+      "korean": "<strong>AI 비서</strong>가 회의록과 업무 요청을 자동 정리해 실수할 걱정을 덜어줍니다. 완성된 문서는 원클릭 내보내기로 팀 채널에 바로 공유하세요.",
+      "aiDraftEn": "<strong>AI Assistant</strong> automatically organizes meeting notes and work requests so you have fewer worries about making mistakes. Share completed documents directly to team channels with One-Click Export.",
+      "editorialHint": "'so you have fewer worries about making mistakes'가 아직 직역투임 -> 'Ship every update error-free.' 또는 'Eliminate manual errors.'로 교정 권장"
+    },
+    {
+      "sectionId": "SEC-03",
+      "korean": "하나의 <strong>워크스페이스</strong>에서 실시간 공동 편집과 대시보드 공유가 가능합니다. 클릭 한 번으로 보고서 완성을 경험해 보세요.",
+      "aiDraftEn": "Real-time collaboration and Dashboard sharing are available in one <strong>Workspace</strong>. Experience completing a report with one click.",
+      "editorialHint": "수동적 서술('are available') 및 'Experience completing' 직역투 -> 'Collaborate in real time and share Dashboards in one <strong>Workspace</strong>. Generate reports in a single click.'로 능동태 교정"
+    },
+    {
+      "sectionId": "SEC-04",
+      "korean": "{user_name}님, 역할 기반 접근 제어와 감사 로그로 팀 데이터를 안전하게 보호합니다. <a href=\"/security\">보안 아키텍처 보기</a>",
+      "aiDraftEn": "{user_name}, protect your team data safely with Role-Based Access Control (RBAC) and Audit Logs. <a href=\"/security\">View Security Architecture</a>",
+      "editorialHint": "'protect ... safely' 중복 의미 제거 및 SaaS 신뢰감 강화 -> 'safeguard team data with Role-Based Access Control (RBAC) and Audit Logs.'"
+    },
+    {
+      "sectionId": "SEC-05",
+      "korean": "스타터 플랜: 무료(최대 5명) | 팀 요금제({plan}): 월 29,000원 ({{price}}/월), <strong>14일 무료 체험</strong> 제공 | 엔터프라이즈: 맞춤 견적(전담 매니저 지원)",
+      "aiDraftEn": "Starter Plan: Free (up to 5 members) | Team Plan ({plan}): KRW 29,000/month ({{price}}/month), includes a <strong>14-day free trial</strong> | Enterprise: Custom Pricing (Dedicated Account Manager included)",
+      "editorialHint": "'5 members' -> 용어집 '좌석(Seat)' 또는 'users'와 일관성 검토, 통화 표기 확인"
+    },
+    {
+      "sectionId": "SEC-06",
+      "korean": "안내: 모든 유료 플랜은 <strong>14일 무료 체험</strong> 종료 전 해지하지 않으면 자동 결제됩니다. 최초 결제 후 환불 기한 7일 이내 전액 환불 가능하며, 연간 결제 시 최대 30% 할인이 적용됩니다(단, 프로모션 중복 불가).",
+      "aiDraftEn": "Note: All paid plans are automatically billed after the <strong>14-day free trial</strong> unless canceled beforehand. Full refunds are available within the 7-day refund window after initial payment, and you can save up to 30% with Annual billing (cannot be combined with other promotions).",
+      "editorialHint": "조건·수치 100% 보존됨. 'Annual billing' 대소문자 및 간결성 최종 다듬기 가능"
+    },
+    {
+      "sectionId": "SEC-07",
+      "korean": "팀의 생산성을 한 단계 높일 준비가 되셨나요? 지금 무료로 시작해보기 | 영업팀에 문의하기 | <a href=\"/pricing\">요금제 자세히 보기</a>",
+      "aiDraftEn": "Are you ready to take your team's productivity to the next level? Start Free Trial | Contact Sales | <a href=\"/pricing\">See Pricing Details</a>",
+      "editorialHint": "'Are you ready to take ... to the next level?'는 흔한 클리셰 -> 'Ready to level up your team's workflow?' 또는 'Ready to move faster as a team?'으로 다듬기"
+    },
+    {
+      "sectionId": "SEC-08",
+      "korean": "Q1. 무료 체험이 끝나면 바로 요금이 청구되나요? A1. 체험 종료 3일 전 알림 메일을 보내드리며, 종료 전 해지하지 않으면 등록된 카드로 자동 결제됩니다. Q2. 팀 요금제에서 중간에 인원을 추가할 수 있나요? A2. 네, 워크스페이스 설정에서 언제든 좌석을 추가할 수 있으며 일할 계산됩니다.",
+      "aiDraftEn": "Q1. Will I be charged right after the free trial ends? A1. We will send you a reminder email 3 days before the trial ends, and unless canceled beforehand, your card on file will be auto-billed. Q2. Can I add people mid-cycle on the Team Plan? A2. Yes, you can add Seats anytime in Workspace settings with Prorated billing.",
+      "editorialHint": "Q2 'add people'을 용어집 'add Seats'로 통일하고 'We will send you'를 'We send' 현재형으로 간결화"
+    }
+  ],
+  "glossaryV2Additions": [
+    {"id": "G21", "ko": "실수 방지 / 실수할 걱정을 덜어줍니다", "doUse": "error-free", "dontUse": "fewer worries about making mistakes", "note": "M04 에디터 교정으로 확정"},
+    {"id": "G22", "ko": "보고서 완성", "doUse": "Generate reports", "dontUse": "Experience completing a report", "note": "SaaS 행동 동사 표준화"}
+  ]
+}

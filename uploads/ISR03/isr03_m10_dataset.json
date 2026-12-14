@@ -1,10 +1,13 @@
 {
   "mission": "ISR03_M10",
   "tuned_config": {
-    "turn_rate_dps": 38,
-    "dive_m_5s": 40,
-    "ml_threshold": 0.95,
-    "p_high": 0.7
+    "turn_rate": 60,
+    "dive_m": 40,
+    "ml_threshold": 1.2,
+    "ml_quantile": 0.995,
+    "p_high": 0.6,
+    "h_max": 0.8,
+    "p_med": 0.25
   },
   "self_checks": [
     "schema_validation",
@@ -17,5 +20,10 @@
     "audit_hash_chain",
     "corrupt_log_quarantine",
     "dashboard_render"
+  ],
+  "compare_targets": [
+    "통합 CONFIG 파라미터(turn_rate=60, dive_m=40, ml_threshold=1.2, ml_quantile=0.995, p_high=0.60, h_max=0.80, p_med=0.25) 일치 여부",
+    "10대 통합 자가검증(self_checks) 전항목 통과 및 기능 커버리지 100%",
+    "단정 문구 0건, 자동 채택 0건, 감사 해시 체인 검증 통과 및 최종 브리핑 패키지 완성"
   ]
 }
